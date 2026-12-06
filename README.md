@@ -3,6 +3,10 @@
 > **View only.** This repository is published for reading and evaluation. It is not open source: you may
 > not build, run, install, copy, modify or redistribute it. See [LICENSE](LICENSE).
 
+<p align="center">
+  <img src="docs/demo.gif" width="300" alt="LexDaily walkthrough: welcome, Learn path, a recall question, a multiple-choice question, session complete, weekly streak, Knowhow, Debrief and the freshness map">
+</p>
+
 An iPhone app that gives a practising lawyer about 15 minutes a day of practice on **their own sources**:
 spaced repetition, AI-graded hypotheticals, a knowhow notebook and matter debriefs.
 
