@@ -1,0 +1,1275 @@
+[
+  {
+    "id": "pdpa-04",
+    "domain": "Data protection",
+    "topic": "Employment · retrenchment selection, outplacement disclosure and access requests",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Restructuring and retrenchment exercises",
+    "prompt": "A Singapore logistics client is retrenching 40 of its 300 staff. HR plans to: (a) score every employee on a selection matrix built from appraisal records and line managers' written comments; (b) send affected employees' names, salaries and years of service to an outplacement firm the client has engaged to run career-transition workshops; and (c) refuse all staff requests to see their scores and the managers' comments. The HR director asks whether any of this needs employee consent and what else HR must do.",
+    "model_answer": "(a) Deciding who is removed from employment is an 'evaluative purpose' (s 2(1), limb (a)(iii)), so necessary collection and use need no consent (First Sch Pt 3 para 2). No purpose notice is required for the evaluative purpose itself (ST 6.24). (b) Outplacement is reasonably part of terminating the employment relationship, so para 10 removes the need for consent. But s 20(4)–(5) still requires HR to tell affected staff the purpose on or before the disclosure and, on request, give a contact person. If the firm processes for the client under a written contract, it is a DI (s 4(2)) and the client stays responsible. (c) A blanket refusal is wrong. Scores and comments kept solely for the selection exercise are opinion data kept solely for an evaluative purpose, so they are exempt from access (Fifth Sch para 1(a); ST 6.10). Other requested data must still be provided (s 21(5)), the rejection notified (s 21(6)), and a copy of withheld data preserved (s 22A; PDP Regs reg 8).",
+    "rubric": [
+      {
+        "point": "(a) Retrenchment selection is an evaluative purpose (removal from employment), covered by First Sch Pt 3 para 2 without consent or purpose notification",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "(b) Outplacement falls within para 10 (terminating employment), but s 20(4)–(5) notification of purpose (and a contact on request) still applies; the outplacement firm is likely a DI under s 4(2)",
+        "cites": [
+          "c4",
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "(c) Opinion data kept solely for an evaluative purpose is exempt from access (Fifth Sch para 1(a)), but a blanket refusal is not",
+        "cites": [
+          "c7",
+          "c8"
+        ]
+      },
+      {
+        "point": "Must provide the non-exempt data, notify the rejection and preserve a copy of withheld data (s 21(5)–(6), s 22A, reg 8)",
+        "cites": [
+          "c9",
+          "c10",
+          "c11",
+          "c12"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "s 2(1) (\"evaluative purpose\")",
+        "anchor": "for removal from employment or office"
+      },
+      {
+        "id": "c2",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 3 para 2",
+        "anchor": "of personal data about an individual is necessary for evaluative purposes"
+      },
+      {
+        "id": "c3",
+        "source": "pdpc-st",
+        "locator": "para 6.24",
+        "anchor": "lies in the requirement to notify individuals for purpose (i) but not for purpose (ii)"
+      },
+      {
+        "id": "c4",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 3 para 10",
+        "anchor": "is reasonable for the purpose of or in relation to the organisation"
+      },
+      {
+        "id": "c5",
+        "source": "pdpa-act",
+        "locator": "s 20(4)",
+        "anchor": "Despite subsection (3), an organisation must comply with subsection (5) on or before collecting"
+      },
+      {
+        "id": "c6",
+        "source": "pdpa-act",
+        "locator": "s 4(2)",
+        "anchor": "do not impose any obligation on a data intermediary in respect of its processing"
+      },
+      {
+        "id": "c7",
+        "source": "pdpa-act",
+        "locator": "Fifth Sch para 1(a)",
+        "anchor": "opinion data kept solely for an evaluative purpose"
+      },
+      {
+        "id": "c8",
+        "source": "pdpc-st",
+        "locator": "para 6.10",
+        "anchor": "will not need to inform a job applicant of the opinions which were formed"
+      },
+      {
+        "id": "c9",
+        "source": "pdpa-act",
+        "locator": "s 21(5)",
+        "anchor": "must provide the individual with access to the personal data and other information without"
+      },
+      {
+        "id": "c10",
+        "source": "pdpa-act",
+        "locator": "s 21(6)",
+        "anchor": "in accordance with the prescribed requirements, notify the individual of the rejection"
+      },
+      {
+        "id": "c11",
+        "source": "pdpa-act",
+        "locator": "s 22A(1)",
+        "anchor": "preserve, for not less than the prescribed period, a copy of the personal data concerned"
+      },
+      {
+        "id": "c12",
+        "source": "pdpa-regs",
+        "locator": "reg 8(2) (\"relevant date\")",
+        "anchor": "the 30th day after the date of refusal"
+      }
+    ],
+    "time_sec": 210,
+    "difficulty": 2,
+    "currency": {
+      "status": "check",
+      "note": "Relies partly on Selected Topics paras 6.10 and 6.24 (rev 23 May 2024); confirm no later revision. The outplacement firm's DI status depends on its contract and whether it uses the data for its own purposes."
+    },
+    "why_it_matters": "Retrenchments generate access requests and disputes; HR needs to know which data it can lawfully withhold and what notice it owes."
+  },
+  {
+    "id": "pdpa-06",
+    "domain": "Data protection",
+    "topic": "Business improvement exception · related-corporation data sharing and follow-on marketing",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Group data strategy; loyalty programmes; analytics",
+    "prompt": "A Singapore retail group's supermarket subsidiary wants to give a sister company (a restaurant chain under the same holding company) the purchase histories of all 1.2 million loyalty members, so the restaurant chain can build a 'seafood-lover' propensity model. The restaurant chain then wants to SMS matching members a dining offer. The supermarket also wants to send the same data to an unrelated fintech partner designing a co-branded card. No one wants to seek fresh consent. Advise on each step.",
+    "model_answer": "Sister company: First Sch Pt 5 lets a corporation collect from a related corporation (Companies Act meaning) for listed purposes, including learning about behaviour and preferences and identifying suitable goods or services (para 1(1)–(2)). Conditions (para 1(3)): the purpose cannot reasonably be achieved without identifiable data, a reasonable person would consider it appropriate, and both companies are bound by a contract, agreement or BCRs requiring safeguards. For these purposes each member must be an existing supermarket customer and an existing or prospective customer of the restaurant chain (para 1(5)). So share only the overlap, not all 1.2 million (KC's supermarket–seafood example). The SMS is outside Pt 5, which excludes messages for an applicable purpose (para 1(6); KC 12.77). The modelling is permitted preparatory analytics (KC 12.79), but the offer needs marketing consent and DNC compliance. Fintech partner: not a related corporation, so Pt 5 is unavailable. Seek consent or, for a non-marketing purpose, consider s 15A after a documented no-adverse-effect assessment.",
+    "rubric": [
+      {
+        "point": "Applies First Sch Pt 5 related-corporation sharing for the listed purposes, with the para 1(3) conditions (identifiable-form necessity, reasonableness, binding safeguards)",
+        "cites": [
+          "c1",
+          "c2",
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "Para 1(5): for behaviour/preference and suitability purposes, members must be existing customers of the discloser and existing/prospective customers of the recipient, so only the overlap may be shared",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "The SMS offer is excluded from the exception (para 1(6); KC 12.77); analytics is preparatory (KC 12.79), but sending needs consent and DNC compliance",
+        "cites": [
+          "c7",
+          "c8",
+          "c9"
+        ]
+      },
+      {
+        "point": "Unrelated partner falls outside Pt 5; needs consent or another route (e.g. s 15A after assessment, not for marketing)",
+        "cites": [
+          "c10",
+          "c11"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 5 para 1(1)(a)",
+        "anchor": "is collected by an organisation (X) that is a corporation from a related corporation (Y)"
+      },
+      {
+        "id": "c2",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 5 para 2",
+        "anchor": "corporation and related corporation have the meanings given by section 4(1) of the Companies Act"
+      },
+      {
+        "id": "c3",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 5 para 1(3)(a)",
+        "anchor": "cannot reasonably be achieved without the collection, use or disclosure"
+      },
+      {
+        "id": "c4",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 5 para 1(3)(c)",
+        "anchor": "bound by any contract or other agreement or binding corporate rules requiring the recipient"
+      },
+      {
+        "id": "c5",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 5 para 1(5)",
+        "anchor": "an existing customer or a prospective customer of X"
+      },
+      {
+        "id": "c6",
+        "source": "pdpc-kc",
+        "locator": "para 12.77 (supermarket example)",
+        "anchor": "The supermarket should not disclose the shopping propensity of all its customers"
+      },
+      {
+        "id": "c7",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 5 para 1(6)",
+        "anchor": "data about P for the purpose of sending to P or another individual a message"
+      },
+      {
+        "id": "c8",
+        "source": "pdpc-kc",
+        "locator": "para 12.77",
+        "anchor": "Organisations cannot rely on the business improvement exception to send direct marketing messages"
+      },
+      {
+        "id": "c9",
+        "source": "pdpc-kc",
+        "locator": "para 12.79",
+        "anchor": "rely on the business improvement exception to use existing customers' personal data for data analytics"
+      },
+      {
+        "id": "c10",
+        "source": "pdpa-act",
+        "locator": "s 15A(4)(a)",
+        "anchor": "the proposed collection, use or disclosure of the personal data is not likely to have"
+      },
+      {
+        "id": "c11",
+        "source": "pdpa-regs",
+        "locator": "reg 13",
+        "anchor": "is the sending of a message to the individual for an applicable purpose"
+      }
+    ],
+    "time_sec": 220,
+    "difficulty": 3,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Group personalisation projects routinely overshare (all customers, not the overlap) and slide from analytics into unconsented marketing."
+  },
+  {
+    "id": "pdpa-07",
+    "domain": "Data protection",
+    "topic": "Vendor contracts · data intermediary clause in a SaaS agreement",
+    "category": "hypothetical",
+    "format": "clause-clinic",
+    "practice_context": "SaaS/outsourcing procurement (customer side)",
+    "prompt": "Your client, a Singapore insurer, is about to sign a SaaS agreement for a claims-handling platform. The vendor is Singapore-incorporated and hosts in Singapore and Australia. It has offered the clause below as its entire data protection schedule. Mark it up from the insurer's PDPA perspective: what is wrong or missing, and why?",
+    "clause": "12.1 Vendor shall use commercially reasonable efforts to keep Customer Data secure. 12.2 Vendor may use Customer Data to provide the Services and to improve and develop Vendor's products, including by training analytics models. 12.3 Vendor shall notify Customer of any Security Incident within 7 days after Vendor has confirmed its root cause. 12.4 Vendor may engage sub-processors at its discretion. 12.5 On termination Vendor will delete Customer Data within 180 days, save for backups retained under Vendor's standard policies.",
+    "model_answer": "12.1: as a DI the vendor is directly bound by s 24 (reasonable security arrangements), and the insurer stays responsible (s 4(3)). Require s 24-level controls, not 'efforts'. 12.2: improving its own products is the vendor's own purpose. For that use it is not a DI and must comply with all obligations (KC 6.25), and the insurer would need a basis to disclose. Limit use to the insurer's documented instructions. 12.3: s 26C(3)(a) requires notice without undue delay once the vendor has reason to believe a breach occurred (KC 20.7), not after root-cause analysis. The insurer needs early notice to assess and meet its 3-day PDPC deadline (s 26D(1)). 12.4: Australian hosting is an overseas transfer the insurer answers for even with a Singapore vendor (KC 6.22). Require comparable protection and named countries (PDP Regs reg 11(2)), plus subprocessor approval and flow-down. 12.5: s 25 binds the DI, and retention ends only when DIs no longer have access (KC 18.10). Define backup retention and require deletion certification.",
+    "rubric": [
+      {
+        "point": "12.1: s 24 binds the DI directly and the insurer remains responsible (s 4(3)); 'commercially reasonable efforts' should become a s 24-level obligation",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "12.2: own-purpose product improvement takes the vendor outside DI status for that use (KC 6.25); restrict to the insurer's instructions",
+        "cites": [
+          "c3"
+        ]
+      },
+      {
+        "point": "12.3: DI must notify without undue delay from reason to believe (s 26C(3)(a); KC 20.7), not after root cause; this protects the insurer's 3-day PDPC deadline",
+        "cites": [
+          "c4",
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "12.4: the insurer bears transfer limitation for Australian hosting via a Singapore vendor (KC 6.22); the contract needs a comparable standard and specified countries (reg 11(2)), plus subprocessor control",
+        "cites": [
+          "c7",
+          "c8",
+          "c9"
+        ]
+      },
+      {
+        "point": "12.5: s 25 applies to the DI; retention ends only when DIs no longer have access (KC 18.10), so backups need defined periods and deletion evidence",
+        "cites": [
+          "c10",
+          "c11"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "s 24",
+        "anchor": "by making reasonable security arrangements to prevent"
+      },
+      {
+        "id": "c2",
+        "source": "pdpa-act",
+        "locator": "s 4(3)",
+        "anchor": "same obligation under this Act in respect of personal data processed on its behalf"
+      },
+      {
+        "id": "c3",
+        "source": "pdpc-kc",
+        "locator": "para 6.25",
+        "anchor": "B will not be considered a data intermediary in respect of such use or disclosure"
+      },
+      {
+        "id": "c4",
+        "source": "pdpa-act",
+        "locator": "s 26C(3)(a)",
+        "anchor": "the data intermediary must, without undue delay, notify that other organisation of the occurrence"
+      },
+      {
+        "id": "c5",
+        "source": "pdpc-kc",
+        "locator": "para 20.7",
+        "anchor": "without undue delay from the time it has credible grounds to believe"
+      },
+      {
+        "id": "c6",
+        "source": "pdpa-act",
+        "locator": "s 26D(1)",
+        "anchor": "no later than 3 calendar days after the day the organisation makes that assessment"
+      },
+      {
+        "id": "c7",
+        "source": "pdpc-kc",
+        "locator": "para 6.22",
+        "anchor": "to an overseas data intermediary or transferred overseas by the data intermediary in Singapore"
+      },
+      {
+        "id": "c8",
+        "source": "pdpa-regs",
+        "locator": "reg 11(2)(a)",
+        "anchor": "require the recipient to provide a standard of protection for the personal data transferred"
+      },
+      {
+        "id": "c9",
+        "source": "pdpa-regs",
+        "locator": "reg 11(2)(b)",
+        "anchor": "specify the countries and territories to which the personal data may be transferred"
+      },
+      {
+        "id": "c10",
+        "source": "pdpa-act",
+        "locator": "s 25",
+        "anchor": "must cease to retain its documents containing personal data, or remove the means"
+      },
+      {
+        "id": "c11",
+        "source": "pdpc-kc",
+        "locator": "para 18.10",
+        "anchor": "when it, its agents and its data intermediaries no longer have access to those documents"
+      }
+    ],
+    "time_sec": 240,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Vendor-paper DPAs routinely bury own-use rights, slow breach notice and open-ended subprocessing; these are the first three redlines."
+  },
+  {
+    "id": "pdpa-09",
+    "domain": "Data protection",
+    "topic": "Data breach notification · triggers and deadlines in an incident response policy",
+    "category": "hypothetical",
+    "format": "clause-clinic",
+    "practice_context": "Incident response planning; board-approved policies",
+    "prompt": "A Singapore fintech's board-approved incident response policy contains the clause below. The CISO says it is 'close enough'. Identify each error against Part 6A of the PDPA and the Breach Regulations, and state the correct triggers and deadlines.",
+    "clause": "9.1 A data breach is reportable only if it affects 1,000 or more customers. 9.2 The Company will notify the PDPC within 30 days after discovering a reportable breach. 9.3 Affected customers will be notified only after the investigation is complete and the PDPC has closed its file. 9.4 No notification is required where the affected data was encrypted.",
+    "model_answer": "9.1: two independent triggers apply. The first is likely significant harm (s 26B(1)(a)), deemed at any size for prescribed data, e.g. name or ID number plus financial data, or an account identifier plus password (Breach Regs reg 3). The second is significant scale: 500 or more individuals, not 1,000 (reg 4). Breaches confined within the organisation are excluded (s 26B(4)). 9.2: 30 days is the PDPC's general expectation for completing the assessment (s 26C(2); KC 20.4), not a notification deadline. Once assessed notifiable, notify the PDPC as soon as practicable and no later than 3 calendar days after the day of assessment (s 26D(1)). 9.3: notify individuals affected by a significant-harm breach as soon as practicable, on or after the PDPC notice (s 26D(2); KC 20.22), not after file closure. Only an LEA instruction, PDPC direction or waiver displaces this (s 26D(6)–(7)). 9.4: pre-breach encryption making harm unlikely excuses notifying individuals only (s 26D(5)(b)). The PDPC must still be notified, with the grounds (KC 20.27; reg 5(3)).",
+    "rubric": [
+      {
+        "point": "9.1: two independent triggers, significant harm (deemed categories, any size) and significant scale at 500 (not 1,000); internal-only breaches excluded",
+        "cites": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c13"
+        ]
+      },
+      {
+        "point": "9.2: 30 days is the assessment expectation; PDPC notice is due no later than 3 calendar days after the day of assessment",
+        "cites": [
+          "c5",
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "9.3: individuals are notified on or after the PDPC notice, not after closure; only s 26D(6)–(7) displaces this",
+        "cites": [
+          "c8",
+          "c9"
+        ]
+      },
+      {
+        "point": "9.4: encryption only engages the s 26D(5)(b) exception for individuals; the PDPC must still be notified, with grounds stated (reg 5(3))",
+        "cites": [
+          "c10",
+          "c11",
+          "c12"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "s 26B(1)(a)",
+        "anchor": "results in, or is likely to result in, significant harm to an affected individual"
+      },
+      {
+        "id": "c2",
+        "source": "pdpa-dbr",
+        "locator": "reg 3(1)(b)(ii)",
+        "anchor": "any password, security code, access code, response to a security question, biometric data"
+      },
+      {
+        "id": "c3",
+        "source": "pdpa-dbr",
+        "locator": "reg 4",
+        "anchor": "the prescribed number of affected individuals is 500"
+      },
+      {
+        "id": "c4",
+        "source": "pdpa-act",
+        "locator": "s 26B(4)",
+        "anchor": "only within an organisation is deemed not to be a notifiable data breach"
+      },
+      {
+        "id": "c5",
+        "source": "pdpa-act",
+        "locator": "s 26C(2)",
+        "anchor": "conduct, in a reasonable and expeditious manner, an assessment of whether the data breach"
+      },
+      {
+        "id": "c6",
+        "source": "pdpc-kc",
+        "locator": "para 20.4",
+        "anchor": "organisations should generally do so within 30 calendar days"
+      },
+      {
+        "id": "c7",
+        "source": "pdpa-act",
+        "locator": "s 26D(1)",
+        "anchor": "no later than 3 calendar days after the day the organisation makes that assessment"
+      },
+      {
+        "id": "c8",
+        "source": "pdpa-act",
+        "locator": "s 26D(2)",
+        "anchor": "the organisation must also notify each affected individual affected by a notifiable data breach"
+      },
+      {
+        "id": "c9",
+        "source": "pdpa-act",
+        "locator": "s 26D(6)",
+        "anchor": "must not notify any affected individual in accordance with subsection (2) if"
+      },
+      {
+        "id": "c10",
+        "source": "pdpa-act",
+        "locator": "s 26D(5)(b)",
+        "anchor": "had implemented, prior to the occurrence of the notifiable data breach, any technological measure"
+      },
+      {
+        "id": "c11",
+        "source": "pdpc-kc",
+        "locator": "para 20.27",
+        "anchor": "need not notify the affected individuals, but it is still required to notify the Commission"
+      },
+      {
+        "id": "c12",
+        "source": "pdpa-dbr",
+        "locator": "reg 5(3)",
+        "anchor": "the grounds (whether under the Act or other written law) for not notifying the affected"
+      },
+      {
+        "id": "c13",
+        "source": "pdpa-dbr",
+        "locator": "reg 3(1)(a)",
+        "anchor": "the individual's full name or alias or identification number, and any of the personal data"
+      }
+    ],
+    "time_sec": 180,
+    "difficulty": 1,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Policies copied from other regimes carry the wrong threshold and clock; the PDPC reads them when it investigates a late notification."
+  },
+  {
+    "id": "pdpa-10",
+    "domain": "Data protection",
+    "topic": "Consent · withdrawal clause in consumer terms",
+    "category": "hypothetical",
+    "format": "clause-clinic",
+    "practice_context": "Consumer subscription terms and privacy notices",
+    "prompt": "A Singapore fitness-app company's subscription terms contain the clause below. The commercial team likes it because it discourages customers from withdrawing marketing consent. You are refreshing the terms. What must change, and why?",
+    "clause": "15.1 You may withdraw any consent you have given us only by giving 60 days' written notice sent by registered post. 15.2 Withdrawal of consent for any purpose, including marketing, will be treated as termination of your subscription, and the early termination fee will apply. 15.3 On withdrawal we will immediately delete all your personal data.",
+    "model_answer": "15.1: s 16(1) requires only reasonable notice. The PDPC's rule of thumb is that 10 business days is reasonable (KC 12.41), and inflexible withdrawal policies are discouraged (KC 12.43). Sixty days by registered post restricts withdrawal. The policy should explain the form and manner of withdrawal and to whom notices go (KC 12.42). 15.2: withdrawal cannot be prohibited, though legal consequences may follow (s 16(3)). Consequences such as early termination arise where withdrawal makes the contract impossible to fulfil (KC 12.44); withdrawing marketing consent does not. Customers must be able to withdraw optional purposes such as marketing without withdrawing those the service needs (KC 12.42(c)). Tying marketing consent to the subscription also makes it a service condition beyond what is reasonable, contrary to s 14(2)(a). Add the s 16(2) duty to explain the likely consequences, and commit to stopping processing, including by DIs and agents (s 16(4)). 15.3: withdrawal does not require deletion (KC 12.54). Retention follows s 25, so replace the promise with a retention statement.",
+    "rubric": [
+      {
+        "point": "15.1: s 16(1) reasonable notice; PDPC rule of thumb of 10 business days; 60 days by registered post is an inflexible restriction",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "15.2: withdrawal cannot be prohibited (s 16(3)); consequences are legitimate only where the service genuinely cannot be provided; optional purposes must be separable (KC 12.42(c)); s 14(2)(a) bars over-broad consent conditions",
+        "cites": [
+          "c4",
+          "c5",
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "Adds the s 16(2) duty to explain likely consequences and the s 16(4) duty to cease processing, including via DIs and agents",
+        "cites": [
+          "c8",
+          "c9"
+        ]
+      },
+      {
+        "point": "15.3: withdrawal does not require deletion; retention is governed by s 25",
+        "cites": [
+          "c10",
+          "c11"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "s 16(1)",
+        "anchor": "On giving reasonable notice to the organisation, an individual may at any time withdraw"
+      },
+      {
+        "id": "c2",
+        "source": "pdpc-kc",
+        "locator": "para 12.41",
+        "anchor": "withdrawal notice of at least ten (10) business days from the day the organisation receives"
+      },
+      {
+        "id": "c3",
+        "source": "pdpc-kc",
+        "locator": "para 12.43",
+        "anchor": "Organisations should not have inflexible consent withdrawal policies that seek to restrict or prevent"
+      },
+      {
+        "id": "c4",
+        "source": "pdpa-act",
+        "locator": "s 16(3)",
+        "anchor": "must not prohibit an individual from withdrawing his or her consent"
+      },
+      {
+        "id": "c5",
+        "source": "pdpc-kc",
+        "locator": "para 12.44",
+        "anchor": "may not stipulate as a term of the contract that the individual cannot withdraw consent"
+      },
+      {
+        "id": "c6",
+        "source": "pdpc-kc",
+        "locator": "para 12.42(c)",
+        "anchor": "Individuals must be allowed to withdraw consent for optional purposes without concurrently withdrawing consent"
+      },
+      {
+        "id": "c7",
+        "source": "pdpa-act",
+        "locator": "s 14(2)(a)",
+        "anchor": "beyond what is reasonable to provide the product or service to that individual"
+      },
+      {
+        "id": "c8",
+        "source": "pdpa-act",
+        "locator": "s 16(2)",
+        "anchor": "must inform the individual of the likely consequences of withdrawing his or her consent"
+      },
+      {
+        "id": "c9",
+        "source": "pdpa-act",
+        "locator": "s 16(4)",
+        "anchor": "must cease (and cause its data intermediaries and agents to cease) collecting"
+      },
+      {
+        "id": "c10",
+        "source": "pdpc-kc",
+        "locator": "para 12.54",
+        "anchor": "does not require an organisation to delete or destroy the individual's personal data upon request"
+      },
+      {
+        "id": "c11",
+        "source": "pdpa-act",
+        "locator": "s 25",
+        "anchor": "must cease to retain its documents containing personal data, or remove the means"
+      }
+    ],
+    "time_sec": 180,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Retention-driven 'consent lock-in' clauses are a recurring ask from commercial teams; the PDPA lets consequences follow but not obstruction."
+  },
+  {
+    "id": "pdpa-14",
+    "domain": "Data protection",
+    "topic": "Access requests · deadline, use-and-disclosure information, fees and refusals",
+    "category": "operative",
+    "format": "rule",
+    "practice_context": "DSAR handling; pre-dispute access requests",
+    "prompt": "A former customer in a billing dispute with your client emails its DPO asking for a copy of all personal data the client holds about her and who it has been shared with. State the operative rules on: (a) the response deadline; (b) what use-and-disclosure information is due; (c) fees; and (d) what the client must do if it withholds any data.",
+    "model_answer": "(a) Respond as soon as reasonably possible (s 21(1)). A written request with sufficient detail is valid (PDP Regs reg 3). If the client cannot respond within 30 days after receiving it (calendar days per KC), it must tell her in writing, within that period, when it will respond (reg 5). (b) Provide the personal data in its possession or control, plus information on how that data has been or may have been used or disclosed in the year before the request (s 21(1)(b)). (c) A reasonable fee may be charged, but only after a written estimate (reg 7(2)), and the client need not respond until she agrees to pay. Corrections are free (reg 7(4)). (d) Exceptions (Fifth Sch; s 21(3)) justify withholding only the affected data. Provide the rest (s 21(5)) and notify the rejection (s 21(6)). Preserve a complete, accurate copy of withheld data for at least 30 days after refusal, or longer if a review or appeal is pending (s 22A; reg 8; KC 15.42).",
+    "rubric": [
+      {
+        "point": "As soon as reasonably possible; a written request with sufficient detail; if not within 30 days, a written interim notice within that period stating when (reg 5)",
+        "cites": [
+          "c1",
+          "c2",
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "Use-and-disclosure information covers the year before the request (s 21(1)(b))",
+        "cites": [
+          "c5"
+        ]
+      },
+      {
+        "point": "Fees: reasonable, only after a written estimate; no fee for correction (reg 7)",
+        "cites": [
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "Withholding: provide the non-excluded data, notify the rejection, preserve a copy for at least 30 days or through any review",
+        "cites": [
+          "c8",
+          "c9",
+          "c10",
+          "c11"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "s 21(1)",
+        "anchor": "as soon as reasonably possible, provide the individual with"
+      },
+      {
+        "id": "c2",
+        "source": "pdpa-regs",
+        "locator": "reg 3(1)",
+        "anchor": "A request to an organisation must be made in writing and must include sufficient detail"
+      },
+      {
+        "id": "c3",
+        "source": "pdpa-regs",
+        "locator": "reg 5",
+        "anchor": "inform the applicant in writing of the time by which it will respond"
+      },
+      {
+        "id": "c4",
+        "source": "pdpc-kc",
+        "locator": "para 15.18 fn 34",
+        "anchor": "Generally, this refers to 30 calendar days."
+      },
+      {
+        "id": "c5",
+        "source": "pdpa-act",
+        "locator": "s 21(1)(b)",
+        "anchor": "used or disclosed by the organisation within a year before the date of the request"
+      },
+      {
+        "id": "c6",
+        "source": "pdpa-regs",
+        "locator": "reg 7(2)(a)",
+        "anchor": "provided the applicant with a written estimate of the fee"
+      },
+      {
+        "id": "c7",
+        "source": "pdpa-regs",
+        "locator": "reg 7(4)",
+        "anchor": "must not charge the applicant any fee to comply with its obligations under section 22(2)"
+      },
+      {
+        "id": "c8",
+        "source": "pdpa-act",
+        "locator": "s 21(5)",
+        "anchor": "must provide the individual with access to the personal data and other information without"
+      },
+      {
+        "id": "c9",
+        "source": "pdpa-act",
+        "locator": "s 21(6)",
+        "anchor": "in accordance with the prescribed requirements, notify the individual of the rejection"
+      },
+      {
+        "id": "c10",
+        "source": "pdpa-act",
+        "locator": "s 22A(1)",
+        "anchor": "preserve, for not less than the prescribed period, a copy of the personal data concerned"
+      },
+      {
+        "id": "c11",
+        "source": "pdpc-kc",
+        "locator": "para 15.42",
+        "anchor": "for a period of at least 30 calendar days after rejecting the access request"
+      }
+    ],
+    "time_sec": 150,
+    "difficulty": 1,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Access requests are increasingly used as pre-litigation discovery; missing the 30-day interim notice is an easy, avoidable breach."
+  },
+  {
+    "id": "pdpa-15",
+    "domain": "Data protection",
+    "topic": "Enforcement · financial penalty caps, factors and procedure",
+    "category": "operative",
+    "format": "rule",
+    "practice_context": "Board risk reporting; breach exposure analysis",
+    "prompt": "A client's board risk committee asks: what is the maximum financial penalty the PDPC can impose on the company for a data protection contravention, how is turnover measured, what drives the amount, and what procedural steps come before a penalty? State the rules.",
+    "model_answer": "Trigger: the PDPC may impose a penalty by written notice where an organisation intentionally or negligently contravenes Parts 3–6A (or 6B), but not for contraventions that are offences (s 48J(1)–(2)). Cap: the prescribed maximum, which can never exceed 10% of annual Singapore turnover where that turnover exceeds $10 million, or $1 million otherwise (s 48J(3); SSO annotation: from 1 October 2022). Turnover comes from the most recent audited accounts available when the penalty is imposed (s 48J(5A)). Amount: the s 48J(6) factors include gravity and duration, type of data, financial gain, and the timeliness and effectiveness of mitigation. They also cover existing compliance measures, previous non-compliance, compliance with directions, proportionality and impact on the business. Procedure: written notice of the proposed action, with at least 14 days for representations (s 48K(1)–(2)), and a payment date at least 28 days after the notice (s 48K(8)). A voluntary undertaking is an alternative route (s 48L). Part 9 (DNC) caps differ: $200,000 for individuals, $1 million otherwise (s 48J(4)).",
+    "rubric": [
+      {
+        "point": "Trigger: intentional or negligent contravention of Parts 3–6A/6B; not where the contravention is an offence",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "Cap: 10% of annual Singapore turnover if it exceeds $10m, otherwise $1m, measured on the latest available audited accounts",
+        "cites": [
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "Amount driven by the s 48J(6) factors, notably mitigation and existing compliance measures",
+        "cites": [
+          "c5"
+        ]
+      },
+      {
+        "point": "Procedure: notice with at least 14 days for representations; payment date at least 28 days out; voluntary undertaking alternative; separate Part 9 caps",
+        "cites": [
+          "c6",
+          "c7",
+          "c8",
+          "c9"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "s 48J(1)(a)",
+        "anchor": "an organisation has intentionally or negligently contravened any provision of Part 3"
+      },
+      {
+        "id": "c2",
+        "source": "pdpa-act",
+        "locator": "s 48J(2)",
+        "anchor": "the breach of which is an offence under this Act"
+      },
+      {
+        "id": "c3",
+        "source": "pdpa-act",
+        "locator": "s 48J(3)(a)",
+        "anchor": "whose annual turnover in Singapore exceeds $10 million — 10% of the annual turnover"
+      },
+      {
+        "id": "c4",
+        "source": "pdpa-act",
+        "locator": "s 48J(5A)",
+        "anchor": "ascertained from the most recent audited accounts of the organisation or person available"
+      },
+      {
+        "id": "c5",
+        "source": "pdpa-act",
+        "locator": "s 48J(6)(d)",
+        "anchor": "took any action to mitigate the effects and consequences of the non-compliance"
+      },
+      {
+        "id": "c6",
+        "source": "pdpa-act",
+        "locator": "s 48K(2)",
+        "anchor": "must be at least 14 days after the date the notice is served"
+      },
+      {
+        "id": "c7",
+        "source": "pdpa-act",
+        "locator": "s 48K(8)",
+        "anchor": "being a date not earlier than 28 days after the notice is issued"
+      },
+      {
+        "id": "c8",
+        "source": "pdpa-act",
+        "locator": "s 48J(4)(a)",
+        "anchor": "in the case of an individual — $200,000"
+      },
+      {
+        "id": "c9",
+        "source": "pdpa-act",
+        "locator": "s 48L(1)",
+        "anchor": "organisation or person concerned may give, and the Commission may accept, a written voluntary undertaking"
+      }
+    ],
+    "time_sec": 120,
+    "difficulty": 1,
+    "currency": {
+      "status": "check",
+      "note": "s 48J(3) caps 'the maximum amount to be prescribed'; the prescribing regulations are not in the source pack. Verify whether a lower maximum is currently prescribed."
+    },
+    "why_it_matters": "Boards ask for the worst case; the answer turns on Singapore turnover, not group revenue."
+  },
+  {
+    "id": "pdpa-16",
+    "domain": "Data protection",
+    "topic": "Retention limitation · when to stop retaining and what counts as ceasing",
+    "category": "operative",
+    "format": "rule",
+    "practice_context": "Records-management policies; legacy data clean-up",
+    "prompt": "A client's IT director says: 'The PDPA lets us keep customer data indefinitely if it is archived and access-restricted. And when a customer withdraws consent, we have to delete everything.' State the correct rules on retention.",
+    "model_answer": "Both statements are wrong. Section 25 requires the organisation to stop retaining documents containing personal data, or to anonymise them, as soon as it is reasonable to assume that (a) retention no longer serves the purpose of collection and (b) retention is no longer necessary for legal or business purposes. There is no fixed period; the test is reasonableness (KC 18.2), and data must not be kept 'just in case' for purposes not notified (KC 18.4). Archiving is still retention: documents in a locked cabinet, a warehouse or an access-restricted archive remain retained (KC 18.11). Retention ends only when the organisation, its agents and its DIs no longer have access, or the data is anonymised (KC 18.10, 18.14). Withdrawal stops further collection, use and disclosure, but s 16(4) is expressly subject to s 25, and withdrawal does not require deletion (KC 12.54). Data still needed for legal or business purposes may be kept. Good practice is a written retention policy that explains any long retention periods (KC 18.8).",
+    "rubric": [
+      {
+        "point": "States the two-limb s 25 test; no fixed period; reasonableness; not 'just in case'",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Archived or restricted data is still retained; ceasing means no access by the organisation, its agents and DIs, or anonymisation",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Withdrawal of consent does not require deletion; s 16(4) is subject to s 25",
+        "cites": [
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "Recommends a documented retention policy (good practice)",
+        "cites": [
+          "c8"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "s 25",
+        "anchor": "must cease to retain its documents containing personal data, or remove the means"
+      },
+      {
+        "id": "c2",
+        "source": "pdpc-kc",
+        "locator": "para 18.2",
+        "anchor": "does not specify a fixed duration of time for which an organisation can retain"
+      },
+      {
+        "id": "c3",
+        "source": "pdpc-kc",
+        "locator": "para 18.4(a)(ii)",
+        "anchor": "must not be kept by an organisation just in case it may be needed"
+      },
+      {
+        "id": "c4",
+        "source": "pdpc-kc",
+        "locator": "para 18.11",
+        "anchor": "merely filed the documents in a locked cabinet, warehoused the documents"
+      },
+      {
+        "id": "c5",
+        "source": "pdpc-kc",
+        "locator": "para 18.10",
+        "anchor": "when it, its agents and its data intermediaries no longer have access to those documents"
+      },
+      {
+        "id": "c6",
+        "source": "pdpa-act",
+        "locator": "s 16(4)",
+        "anchor": "Subject to section 25, if an individual withdraws consent to the collection"
+      },
+      {
+        "id": "c7",
+        "source": "pdpc-kc",
+        "locator": "para 12.54",
+        "anchor": "does not require an organisation to delete or destroy the individual's personal data upon request"
+      },
+      {
+        "id": "c8",
+        "source": "pdpc-kc",
+        "locator": "para 18.8",
+        "anchor": "organisations should prepare an appropriate personal data retention policy"
+      }
+    ],
+    "time_sec": 120,
+    "difficulty": 1,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Over-retention inflates breach impact and access-request scope; clients get both directions of this rule wrong."
+  },
+  {
+    "id": "pdpa-20",
+    "domain": "Data protection",
+    "topic": "Exceptions · legitimate interests exception step by step",
+    "category": "operative",
+    "format": "framework",
+    "practice_context": "Fraud prevention, security and industry data-sharing arrangements",
+    "prompt": "Four Singapore buy-now-pay-later providers want to share, without consent, a list of customers flagged for first-party fraud (name, phone number, device ID, amounts written off). Walk through the legitimate interests exception step by step, including what the assessment must record and what must be disclosed.",
+    "model_answer": "1. Articulate the legitimate interest, its beneficiaries and real, not speculative, benefits (KC 12.58). Fraud prevention is a recognised example (KC 12.63). 2. Assess before collecting, using or disclosing (First Sch Pt 3 para 1(2)(a), (3)). Identify likely adverse effects and implement reasonable measures, such as minimisation, access controls and accuracy checks. Then balance: the interests must outweigh any residual adverse effect (para 1(1)(b); KC 12.67). 3. Record the reg 15(2) particulars: data types, volume, purposes and methods; the residual adverse effect; the interests; any other beneficiary, named or described; and reasons the interests prevail. Retain the record while relying on the exception (reg 15(3)). A joint assessment by the four providers is allowed (KC 12.68). 4. Give individuals reasonable access to information about the reliance, e.g. in each public data protection policy, with a contact person (para 1(2)(b); KC 12.61). The assessment itself need not be published (KC 12.60). 5. Limits: no marketing messages (para 1(4)); accuracy duties apply to data used for decisions and disclosed (s 23).",
+    "rubric": [
+      {
+        "point": "Identify and articulate the legitimate interest with real benefits; fraud prevention is a recognised example",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "Prior assessment: adverse effects, reasonable measures, then a balancing test against the residual adverse effect",
+        "cites": [
+          "c3",
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Records the reg 15(2) contents (including named/described third-party beneficiaries and reasons), retained while relied on; joint assessment permitted",
+        "cites": [
+          "c6",
+          "c7",
+          "c8",
+          "c9"
+        ]
+      },
+      {
+        "point": "Discloses reliance with reasonable access to information and a contact; the assessment need not be published",
+        "cites": [
+          "c10",
+          "c11"
+        ]
+      },
+      {
+        "point": "Limits: no marketing messages (para 1(4)); s 23 accuracy for decision-making and disclosed data",
+        "cites": [
+          "c12",
+          "c13"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpc-kc",
+        "locator": "para 12.58(b)",
+        "anchor": "the identified benefits should not be purely speculative"
+      },
+      {
+        "id": "c2",
+        "source": "pdpc-kc",
+        "locator": "para 12.63",
+        "anchor": "detecting or preventing illegal activities (e.g. fraud, money laundering)"
+      },
+      {
+        "id": "c3",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 3 para 1(2)(a)",
+        "anchor": "conduct an assessment, before collecting, using or disclosing the personal data"
+      },
+      {
+        "id": "c4",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 3 para 1(1)(b)",
+        "anchor": "legitimate interests of the organisation or other person outweigh any adverse effect on the individual"
+      },
+      {
+        "id": "c5",
+        "source": "pdpc-kc",
+        "locator": "para 12.67",
+        "anchor": "conduct a balancing test as an additional step in the assessment"
+      },
+      {
+        "id": "c6",
+        "source": "pdpa-regs",
+        "locator": "reg 15(2)(b)",
+        "anchor": "identify any residual adverse effect on any individual after implementing any reasonable measures"
+      },
+      {
+        "id": "c7",
+        "source": "pdpa-regs",
+        "locator": "reg 15(2)(d)",
+        "anchor": "to a person other than the organisation, identify that other person by name or description"
+      },
+      {
+        "id": "c8",
+        "source": "pdpa-regs",
+        "locator": "reg 15(3)",
+        "anchor": "must retain a copy of the assessment it conducted in accordance with paragraph 1(2)(a)"
+      },
+      {
+        "id": "c9",
+        "source": "pdpc-kc",
+        "locator": "para 12.68",
+        "anchor": "Joint assessments may also be conducted by the disclosing and receiving organisations"
+      },
+      {
+        "id": "c10",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 3 para 1(2)(b)",
+        "anchor": "provide the individual with reasonable access to information about the organisation's collection"
+      },
+      {
+        "id": "c11",
+        "source": "pdpc-kc",
+        "locator": "para 12.60",
+        "anchor": "organisations are not required to make available their assessments of legitimate interests to the public"
+      },
+      {
+        "id": "c12",
+        "source": "pdpa-act",
+        "locator": "First Sch Pt 3 para 1(4)",
+        "anchor": "sending to that individual or any other individual a message for an applicable purpose"
+      },
+      {
+        "id": "c13",
+        "source": "pdpa-act",
+        "locator": "s 23(a)",
+        "anchor": "likely to be used by the organisation to make a decision that affects the individual"
+      }
+    ],
+    "time_sec": 200,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Fraud and security data-sharing consortia run on legitimate interests; the PDPC can ask for the assessment at any time."
+  },
+  {
+    "id": "pdpa-23",
+    "domain": "Data protection",
+    "topic": "Data breach notification · which incidents are notifiable to the PDPC",
+    "category": "operative",
+    "format": "distinguish",
+    "practice_context": "Incident triage",
+    "prompt": "Which ONE of these incidents is NOT notifiable to the PDPC?",
+    "options": [
+      "A misdirected mailing exposes 620 customers' names, email addresses and loyalty-point balances.",
+      "A credential-stuffing attack exposes 14 users' account usernames together with their passwords.",
+      "HR emails a salary spreadsheet for 80 staff to the company's own finance team, who are not authorised to see it; it is contained, deleted and never leaves the company.",
+      "A stolen, unencrypted laptop holds 45 clinic patients' full names and records of their HIV diagnosis and treatment."
+    ],
+    "answer_index": 2,
+    "model_answer": "C. Unauthorised access, use, disclosure or similar occurring only within one organisation is deemed not notifiable (s 26B(4)); KC 20.6 uses a misdirected internal HR email as its example. A is notifiable to the PDPC on scale alone: 500 or more affected individuals (Breach Regs reg 4; KC 20.20). None of the data is prescribed, so individuals must be told only if the assessment also finds likely significant harm (s 26D(2)). B is notifiable at any size: an account identifier plus password is deemed significant harm (reg 3(1)(b)), so the PDPC and the users must be told. D is notifiable: full name plus a health professional's HIV diagnosis or treatment is prescribed data (reg 3(1)(a); Schedule Pt 1 item 18(b)), so the PDPC and the patients must be told. Each notifiable case runs on the PDPC clock of no later than 3 calendar days after the day of assessment (s 26D(1)).",
+    "rubric": [
+      {
+        "point": "Identifies C: breaches confined within the organisation are deemed not notifiable (s 26B(4); KC 20.6)",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "A: significant scale (500+) requires PDPC notice even without prescribed data; individual notice attaches only to the significant-harm limb; 3-day PDPC clock",
+        "cites": [
+          "c3",
+          "c4",
+          "c5",
+          "c9"
+        ]
+      },
+      {
+        "point": "B and D: deemed significant harm (credentials limb; name + prescribed medical data), so notify the PDPC and individuals",
+        "cites": [
+          "c6",
+          "c7",
+          "c8"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpa-act",
+        "locator": "s 26B(4)",
+        "anchor": "only within an organisation is deemed not to be a notifiable data breach"
+      },
+      {
+        "id": "c2",
+        "source": "pdpc-kc",
+        "locator": "para 20.6",
+        "anchor": "contained within the organisation, the data breach is not subject to the DBN Obligation"
+      },
+      {
+        "id": "c3",
+        "source": "pdpa-dbr",
+        "locator": "reg 4",
+        "anchor": "the prescribed number of affected individuals is 500"
+      },
+      {
+        "id": "c4",
+        "source": "pdpc-kc",
+        "locator": "para 20.20",
+        "anchor": "even if the data breach does not involve any prescribed personal data"
+      },
+      {
+        "id": "c5",
+        "source": "pdpa-act",
+        "locator": "s 26D(1)",
+        "anchor": "no later than 3 calendar days after the day the organisation makes that assessment"
+      },
+      {
+        "id": "c6",
+        "source": "pdpa-dbr",
+        "locator": "reg 3(1)(b)(ii)",
+        "anchor": "any password, security code, access code, response to a security question, biometric data"
+      },
+      {
+        "id": "c7",
+        "source": "pdpa-dbr",
+        "locator": "reg 3(1)(a)",
+        "anchor": "the individual's full name or alias or identification number, and any of the personal data"
+      },
+      {
+        "id": "c8",
+        "source": "pdpa-dbr",
+        "locator": "Schedule Pt 1 item 18",
+        "anchor": "diagnosis, treatment, prevention or alleviation by a health professional of any of the following"
+      },
+      {
+        "id": "c9",
+        "source": "pdpa-act",
+        "locator": "s 26D(2)",
+        "anchor": "affected individual affected by a notifiable data breach mentioned in section 26B(1)(a)"
+      }
+    ],
+    "time_sec": 90,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Triage in the first hours decides the 3-day clock; the scale limb, the credentials limb and the internal carve-out are the usual misses."
+  },
+  {
+    "id": "pdpa-25",
+    "domain": "Data protection",
+    "topic": "Scope and roles · spotting when a service provider is not a data intermediary",
+    "category": "operative",
+    "format": "distinguish",
+    "practice_context": "Vendor classification in outsourcing and SaaS deals",
+    "prompt": "Each supplier below handles personal data for a Singapore client under a written contract. For which ONE is the supplier acting as an organisation in its own right, bearing all the Data Protection Provisions, for the activity described?",
+    "options": [
+      "A courier delivering parcels using the recipient names and addresses supplied by the sender",
+      "A market research firm collecting survey responses solely to produce a report for its client, keeping no copies",
+      "A CRM vendor that also copies its customers' contact lists into its own prospect database to sell its services",
+      "A group payroll company processing sister companies' payroll strictly on their written instructions"
+    ],
+    "answer_index": 2,
+    "model_answer": "C. A data intermediary processes personal data on behalf of another organisation (s 2(1)). Under a written contract it carries only the protection, retention and breach-notice-to-principal duties (s 4(2)). A supplier that uses or discloses data beyond the processing its customer requires has decided the purpose and manner itself. For that use it is not a DI and must comply with all Data Protection Provisions (KC 6.25). Copying contact lists into the vendor's own prospect database is exactly that. A, B and D track the PDPC's DI examples. A courier processing recipient details for the sender, and a research firm processing solely for its client's report, are DIs (KC 6.27 examples). A group company can be a DI for other members (KC 6.28). The contractual label does not decide it; the test is who determines the purpose of each activity, and roles are data-set specific (KC 6.29).",
+    "rubric": [
+      {
+        "point": "Identifies C: using data beyond the customer's instructions makes the supplier an organisation for that use (KC 6.25)",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "States the DI definition and the limited s 4(2) obligations",
+        "cites": [
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "Explains why A, B and D are DIs per the PDPC examples (including intra-group DIs), and that roles are data-set specific",
+        "cites": [
+          "c5",
+          "c6",
+          "c7"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pdpc-kc",
+        "locator": "para 6.25",
+        "anchor": "B will not be considered a data intermediary in respect of such use or disclosure"
+      },
+      {
+        "id": "c2",
+        "source": "pdpc-kc",
+        "locator": "para 6.25",
+        "anchor": "Since B has exercised its own judgement in determining the purpose and manner"
+      },
+      {
+        "id": "c3",
+        "source": "pdpa-act",
+        "locator": "s 2(1) (\"data intermediary\")",
+        "anchor": "processes personal data on behalf of another organisation but does not include an employee"
+      },
+      {
+        "id": "c4",
+        "source": "pdpa-act",
+        "locator": "s 4(2)",
+        "anchor": "do not impose any obligation on a data intermediary in respect of its processing"
+      },
+      {
+        "id": "c5",
+        "source": "pdpc-kc",
+        "locator": "para 6.27 (courier example)",
+        "anchor": "XYZ will be considered ABC's data intermediary under the PDPA as it is processing"
+      },
+      {
+        "id": "c6",
+        "source": "pdpc-kc",
+        "locator": "para 6.28",
+        "anchor": "a corporate group of organisations to act as a data intermediary for other members"
+      },
+      {
+        "id": "c7",
+        "source": "pdpc-kc",
+        "locator": "para 6.29",
+        "anchor": "can be considered a data intermediary in respect of a set of personal data while"
+      }
+    ],
+    "time_sec": 90,
+    "difficulty": 1,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Role classification drives the whole contract: get the DI/organisation line wrong and every downstream clause is misallocated."
+  }
+]

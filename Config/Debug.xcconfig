@@ -1,0 +1,5 @@
+// Debug build settings. Personal signing values go in Local.xcconfig (gitignored), which is
+// included last so it can override anything above (DEVELOPMENT_TEAM, PRODUCT_BUNDLE_IDENTIFIER).
+PRODUCT_BUNDLE_IDENTIFIER = app.lexdaily.ios
+CODE_SIGN_STYLE = Automatic
+#include? "Local.xcconfig"

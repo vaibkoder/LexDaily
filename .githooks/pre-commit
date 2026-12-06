@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# LexDaily pre-commit wall (invariant 3). Activate with: git config core.hooksPath .githooks
+# Blocks: .private/ paths, secrets files, Anthropic key patterns, and files > 5 MB (textbook PDFs etc.).
+set -uo pipefail
+
+fail() { echo "BLOCKED (pre-commit wall): $1" >&2; exit 1; }
+
+staged="$(git diff --cached --name-only --diff-filter=ACMR)"
+[ -z "$staged" ] && exit 0
+
+while IFS= read -r f; do
+  case "$f" in
+    .private/*|*/.private/*) fail "$f is under .private/ (source text is never committed)";;
+    *Secrets.xcconfig|.env|.env.*|*/.env|*.pem|*.p12|*.mobileprovision) fail "$f looks like a secret";;
+  esac
+  if [ -f "$f" ]; then
+    size=$(wc -c <"$f" | tr -d ' ')
+    [ "$size" -gt 5242880 ] && fail "$f is ${size} bytes (> 5 MB). Large sources stay in .private/"
+  fi
+done <<< "$staged"
+
+if git diff --cached -U0 | grep -E '^\+' | grep -Eq 'sk-ant-[A-Za-z0-9_-]{20,}'; then
+  fail "an Anthropic API key pattern (sk-ant-…) is in the staged diff"
+fi
+exit 0

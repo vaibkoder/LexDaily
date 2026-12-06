@@ -1,0 +1,770 @@
+[
+  {
+    "id": "eta-01",
+    "domain": "Electronic transactions",
+    "topic": "Electronic contracts · web-shop pricing error and automated order confirmation",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "E-commerce terms and order-flow design",
+    "prompt": "Your client runs a B2B web shop for IT hardware. A pricing glitch lists a S$5,000 server at S$50 for six hours. A reseller's procurement software places 200 orders; the client's platform automatically emails 'Your order is confirmed' for each, with no human review. The client wants to cancel. Its terms of sale say nothing about when a contract is formed. Identify the Electronic Transactions Act issues and what the client should change in its order flow.",
+    "model_answer": "Formation. A generally accessible web listing, including an interactive order page, is an invitation to make offers unless it clearly shows an intention to be bound on acceptance (s 14). So the reseller's orders are the offers. The question is whether the automatic 'confirmed' email accepted them. Offer and acceptance may be expressed by electronic communications (s 11(1)). A contract formed between automated message systems is not invalid solely because no natural person reviewed each action (s 15), so 'no human saw it' is no defence. Error. The s 16 withdrawal right is for a natural person's input error made with another party's automated system. It does not cover the seller's own pricing glitch. That error falls to the general law, which s 16(3) preserves. Fixes: word the auto-email as an acknowledgment of receipt, not acceptance; state in the terms that a contract forms only on express acceptance or despatch; and keep an error-correction mechanism in the checkout.",
+    "rubric": [
+      {
+        "point": "Web listing is an invitation to make offers unless it clearly indicates intention to be bound (s 14); the reseller's orders are offers",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "Electronic offer and acceptance are effective (s 11(1)); automated-system contracts are not invalid for lack of human review (s 15)",
+        "cites": [
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "s 16 covers a natural person's input error, not the seller's own pricing error; other error rules are preserved (s 16(3))",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "Practical fix: auto-email as acknowledgment only and terms fixing when acceptance occurs",
+        "cites": [
+          "c1",
+          "c4"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "eta-act",
+        "locator": "s 14",
+        "anchor": "is to be considered as an invitation to make offers, unless it clearly indicates"
+      },
+      {
+        "id": "c2",
+        "source": "eta-act",
+        "locator": "s 14",
+        "anchor": "including a proposal that makes use of interactive applications for the placement of orders"
+      },
+      {
+        "id": "c3",
+        "source": "eta-act",
+        "locator": "s 11(1)",
+        "anchor": "the acceptance of an offer may be expressed by means of electronic communications"
+      },
+      {
+        "id": "c4",
+        "source": "eta-act",
+        "locator": "s 15",
+        "anchor": "no natural person reviewed or intervened in each of the individual actions"
+      },
+      {
+        "id": "c5",
+        "source": "eta-act",
+        "locator": "s 16(1)",
+        "anchor": "makes an input error in an electronic communication exchanged with the automated message system"
+      },
+      {
+        "id": "c6",
+        "source": "eta-act",
+        "locator": "s 16(3)",
+        "anchor": "any rule of law that may govern the consequences of any error"
+      }
+    ],
+    "confusable_with": "eta-02",
+    "time_sec": 240,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Pricing glitches go viral within hours; whether the auto-confirmation email is an acceptance decides whether the client is stuck with the orders."
+  },
+  {
+    "id": "eta-02",
+    "domain": "Electronic transactions",
+    "topic": "Electronic contracts · supplier portal terms on input errors and notice receipt",
+    "category": "hypothetical",
+    "format": "clause-clinic",
+    "practice_context": "Procurement portal terms (customer side)",
+    "prompt": "Your client, a Singapore hospital group, must accept a medical-supplies vendor's online ordering portal terms. Staff key orders directly into the portal, which has no order-review screen. Review the clause below from the hospital's side under the Electronic Transactions Act: is it effective, and what would you ask for?",
+    "clause": "9.1 Orders submitted through the Portal are final and irrevocable. Customer waives any right under section 16 of the Electronic Transactions Act 2010 to withdraw any order or part of an order on account of an input error. 9.2 Any notice from Supplier is received by Customer when sent to any email address held in Supplier's records for Customer.",
+    "model_answer": "9.1 is likely effective. Parties may by agreement exclude s 16, or vary its effect (s 5(3)). The waiver strips the hospital of a useful default. Where staff make an input error in a vendor's automated system that gives no chance to correct it, s 16(1) lets the hospital withdraw the affected portion. It must notify the error as soon as possible and not have used or received material benefit from the goods (s 16(2)). Ask for deletion of the waiver, or a mandatory review-and-correct step before submission, since the right exists only where no opportunity to correct is given. 9.2 displaces the s 13 default, which parties may also vary (s 5(3)). By default, an email to a designated address is received when capable of retrieval there (s 13(2)). At an undesignated address, the addressee must also become aware it was sent (s 13(3)). Replace 'any email address' with a named notices address, and require a copy to a second recipient.",
+    "rubric": [
+      {
+        "point": "Parties may exclude or vary ss 13 and 16 by agreement (s 5(3)), so the clause is likely effective",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "States the s 16 default: withdrawal of the erroneous portion where no opportunity to correct; prompt notice and no material benefit",
+        "cites": [
+          "c2",
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "States the s 13 receipt default: designated address = capable of retrieval; undesignated address also needs awareness",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "Redlines: delete the waiver or require a correction step; name a designated notices address",
+        "cites": [
+          "c2",
+          "c5"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "eta-act",
+        "locator": "s 5(3)(a)",
+        "anchor": "exclude section 6, 11, 12, 13, 14, 15 or 16 from applying to"
+      },
+      {
+        "id": "c2",
+        "source": "eta-act",
+        "locator": "s 16(1)",
+        "anchor": "does not provide the person with an opportunity to correct the error"
+      },
+      {
+        "id": "c3",
+        "source": "eta-act",
+        "locator": "s 16(2)(a)",
+        "anchor": "notifies the other party of the error as soon as possible"
+      },
+      {
+        "id": "c4",
+        "source": "eta-act",
+        "locator": "s 16(2)(b)",
+        "anchor": "has not used or received any material benefit or value from the goods or services"
+      },
+      {
+        "id": "c5",
+        "source": "eta-act",
+        "locator": "s 13(2)",
+        "anchor": "retrieved by the addressee at an electronic address designated by the addressee"
+      },
+      {
+        "id": "c6",
+        "source": "eta-act",
+        "locator": "s 13(3)",
+        "anchor": "the addressee becomes aware that the electronic communication has been sent to that address"
+      }
+    ],
+    "confusable_with": "eta-01",
+    "time_sec": 240,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Vendor portal terms quietly contract out of the ETA defaults; the customer only notices after a fat-finger order or a missed notice."
+  },
+  {
+    "id": "eta-03",
+    "domain": "Electronic transactions",
+    "topic": "Electronic contracts · time and place of receipt of an emailed option notice",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Share purchase option / notice deadlines",
+    "prompt": "A call option in a shareholders' agreement must be exercised by notice received by 5pm on 30 June. The notices clause lists the seller's legal@ address but is silent on email timing. At 4:58pm on 30 June, the buyer's counsel emails the exercise notice to the seller CEO's personal Gmail. The CEO reads it at 9am on 1 July. The seller's mail servers are in the US. Has the option been validly exercised in time? Identify the issues.",
+    "model_answer": "Despatch is when the email leaves the sender's information system (s 13(1)(a)), but the option turns on receipt. At a designated address, receipt is when the email becomes capable of being retrieved there (s 13(2)), presumed once it reaches that address (s 13(4)). Had counsel sent it to legal@ at 4:58pm, it would likely have been in time. The CEO's Gmail was not designated. At an undesignated address, receipt also needs the addressee to become aware the email was sent there (s 13(3)). On these facts that happened at 9am on 1 July, so the notice was late unless the seller knew of it earlier. US servers do not matter: the email is deemed received at the addressee's place of business (s 13(5)), and the receipt rules apply wherever the server sits (s 13(6)). Check the agreement: parties may vary s 13 (s 5(3)). Practical: re-serve at once, and argue waiver or estoppel if needed.",
+    "rubric": [
+      {
+        "point": "Distinguishes despatch (leaves the originator's system) from receipt",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "Designated address: receipt when capable of retrieval, presumed on reaching the address",
+        "cites": [
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Undesignated personal address: also requires the addressee's awareness, so received 1 July and late",
+        "cites": [
+          "c4"
+        ]
+      },
+      {
+        "point": "Place of receipt is the addressee's place of business regardless of server location; parties may vary s 13",
+        "cites": [
+          "c5",
+          "c6",
+          "c7"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "eta-act",
+        "locator": "s 13(1)(a)",
+        "anchor": "the time when it leaves an information system under the control of the originator"
+      },
+      {
+        "id": "c2",
+        "source": "eta-act",
+        "locator": "s 13(2)",
+        "anchor": "retrieved by the addressee at an electronic address designated by the addressee"
+      },
+      {
+        "id": "c3",
+        "source": "eta-act",
+        "locator": "s 13(4)",
+        "anchor": "presumed to be capable of being retrieved by the addressee when it reaches"
+      },
+      {
+        "id": "c4",
+        "source": "eta-act",
+        "locator": "s 13(3)",
+        "anchor": "the addressee becomes aware that the electronic communication has been sent to that address"
+      },
+      {
+        "id": "c5",
+        "source": "eta-act",
+        "locator": "s 13(5)",
+        "anchor": "deemed to be received at the place where the addressee has its place of business"
+      },
+      {
+        "id": "c6",
+        "source": "eta-act",
+        "locator": "s 13(6)",
+        "anchor": "the place where the information system supporting an electronic address is located may be different"
+      },
+      {
+        "id": "c7",
+        "source": "eta-act",
+        "locator": "s 5(3)(a)",
+        "anchor": "exclude section 6, 11, 12, 13, 14, 15 or 16 from applying to"
+      }
+    ],
+    "time_sec": 210,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Option, termination and claims-notice deadlines are lost by emailing the wrong inbox two minutes before the cut-off."
+  },
+  {
+    "id": "eta-04",
+    "domain": "Electronic transactions",
+    "topic": "E-signatures · when an electronic record satisfies writing and signature requirements",
+    "category": "operative",
+    "format": "rule",
+    "practice_context": "E-signing closings and board/consent documents",
+    "prompt": "A client asks whether a document that must by law be 'in writing and signed' can be closed by e-signature platform, or by typed names in an email exchange. State the ETA rules: (a) when an electronic record satisfies a writing requirement; (b) when it satisfies a signature requirement; (c) how parties can contract out or add formalities; and (d) where the Act does not help.",
+    "model_answer": "(a) Writing: an electronic record satisfies a writing requirement if its information is accessible so as to be usable for subsequent reference (s 7). (b) Signature: the requirement is met if a method identifies the person and indicates their intention in respect of the information (s 8(a)). The method must also be either as reliable as appropriate for the purpose, in all the circumstances including any relevant agreement, or proven in fact to have fulfilled those functions (s 8(b)). A typed name can qualify. The platform's audit trail helps prove the method. (c) Parties may exclude electronic records or signatures, or impose extra form or authentication requirements, by agreement (s 5(2)). Consent to electronic form may be inferred from conduct (s 5(1)). Check the documents and any counterparty signing protocol. (d) Part 2 does not apply to the First Schedule matters (s 4): wills; indentures, declarations of trust and powers of attorney (subject to carve-outs); and contracts for the sale or disposition of, or conveyances of, immovable property.",
+    "rubric": [
+      {
+        "point": "Writing: accessible so as to be usable for subsequent reference (s 7)",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "Signature: method identifies the person and indicates intention, and is appropriately reliable or proven in fact (s 8)",
+        "cites": [
+          "c2",
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "Party autonomy: exclude e-records or add formalities by agreement; consent inferable from conduct (s 5)",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "First Schedule exclusions (s 4): wills, trusts/POAs and immovable property",
+        "cites": [
+          "c7",
+          "c8",
+          "c9"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "eta-act",
+        "locator": "s 7",
+        "anchor": "contained in the electronic record is accessible so as to be usable for subsequent reference"
+      },
+      {
+        "id": "c2",
+        "source": "eta-act",
+        "locator": "s 8(a)",
+        "anchor": "a method is used to identify the person and to indicate that person's intention"
+      },
+      {
+        "id": "c3",
+        "source": "eta-act",
+        "locator": "s 8(b)(i)",
+        "anchor": "as reliable as appropriate for the purpose for which the electronic record was generated"
+      },
+      {
+        "id": "c4",
+        "source": "eta-act",
+        "locator": "s 8(b)(ii)",
+        "anchor": "proven in fact to have fulfilled the functions described in paragraph (a)"
+      },
+      {
+        "id": "c5",
+        "source": "eta-act",
+        "locator": "s 5(2)(b)",
+        "anchor": "imposing additional requirements as to the form or authentication of the contract"
+      },
+      {
+        "id": "c6",
+        "source": "eta-act",
+        "locator": "s 5(1)",
+        "anchor": "such agreement or consent may be inferred from the conduct of the parties"
+      },
+      {
+        "id": "c7",
+        "source": "eta-act",
+        "locator": "s 4(1)",
+        "anchor": "do not apply to any rule of law requiring writing or signatures"
+      },
+      {
+        "id": "c8",
+        "source": "eta-act",
+        "locator": "First Sch item 2",
+        "anchor": "The creation, performance or enforcement of an indenture, declaration of trust or power of attorney"
+      },
+      {
+        "id": "c9",
+        "source": "eta-act",
+        "locator": "First Sch item 3",
+        "anchor": "Any contract for the sale or other disposition of immovable property"
+      }
+    ],
+    "confusable_with": "eta-06",
+    "time_sec": 150,
+    "difficulty": 1,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Every remote closing turns on whether e-signing satisfies the formality; the First Schedule is where it silently does not."
+  },
+  {
+    "id": "eta-05",
+    "domain": "Electronic transactions",
+    "topic": "Scope · First Schedule exclusions from e-signing",
+    "category": "operative",
+    "format": "distinguish",
+    "practice_context": "Deal closing checklist",
+    "prompt": "A client wants to sign everything on its closing checklist by e-signature. Which ONE of these is NOT excluded from Part 2 of the Electronic Transactions Act by the First Schedule?",
+    "options": [
+      "A general power of attorney the CFO grants so a colleague can sign completion documents while she is overseas.",
+      "The option to purchase for the company's new office unit.",
+      "A lasting power of attorney defined under section 2(1) of the Mental Capacity Act 2008.",
+      "A declaration of trust over shares held by a nominee."
+    ],
+    "answer_index": 2,
+    "model_answer": "C. First Schedule item 2 excludes indentures, declarations of trust and powers of attorney. It expressly carves out implied, constructive and resulting trusts and a lasting power of attorney defined under s 2(1) of the Mental Capacity Act 2008. Part 2 therefore still applies to the LPA. A is excluded: a general power of attorney falls within item 2, so Part 2's writing and signature rules (ss 7, 8) cannot be relied on. B is excluded: item 3 covers any contract for the sale or other disposition of immovable property or any interest in it, and item 4 covers conveyances and transfers of such interests. D is excluded: an express declaration of trust is within item 2; only implied, constructive and resulting trusts are carved out. The exclusion operates on rules of law requiring writing or signatures in those matters (s 4(1)). Practical: run wet-ink or deed execution for A, B and D.",
+    "rubric": [
+      {
+        "point": "Identifies C: the LPA is carved out of item 2, so Part 2 still applies",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "A and D: powers of attorney and express declarations of trust are excluded by item 2",
+        "cites": [
+          "c2"
+        ]
+      },
+      {
+        "point": "B: contracts for sale or disposition of immovable property (item 3) and conveyances (item 4) are excluded",
+        "cites": [
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "Exclusion bites on rules of law requiring writing or signatures in those matters (s 4(1))",
+        "cites": [
+          "c5"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "eta-act",
+        "locator": "First Sch item 2",
+        "anchor": "with the exception of implied, constructive and resulting trusts and a lasting power of attorney"
+      },
+      {
+        "id": "c2",
+        "source": "eta-act",
+        "locator": "First Sch item 2",
+        "anchor": "The creation, performance or enforcement of an indenture, declaration of trust or power of attorney"
+      },
+      {
+        "id": "c3",
+        "source": "eta-act",
+        "locator": "First Sch item 3",
+        "anchor": "Any contract for the sale or other disposition of immovable property"
+      },
+      {
+        "id": "c4",
+        "source": "eta-act",
+        "locator": "First Sch item 4",
+        "anchor": "The conveyance of immovable property or the transfer of any interest in immovable property"
+      },
+      {
+        "id": "c5",
+        "source": "eta-act",
+        "locator": "s 4(1)",
+        "anchor": "do not apply to any rule of law requiring writing or signatures"
+      }
+    ],
+    "confusable_with": "eta-04",
+    "time_sec": 90,
+    "difficulty": 1,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "The POA and property documents on a closing checklist are the ones that cannot simply go through the e-signing platform."
+  },
+  {
+    "id": "eta-06",
+    "domain": "Electronic transactions",
+    "topic": "Secure electronic signatures · conditions and evidential presumptions",
+    "category": "hypothetical",
+    "format": "explain-it",
+    "practice_context": "Choosing an e-signing method for high-value documents",
+    "prompt": "Your client, a lender, is choosing between a basic click-to-sign tool and a certificate-based digital signing service for facility agreements and guarantees. Its general counsel asks: 'If a guarantor later says he never signed, which option puts us in a better position in court, and what should the facility documents say?' Explain in terms she can act on.",
+    "model_answer": "The Act gives evidential presumptions only to a secure electronic signature. A signature is secure if a specified security procedure, or a commercially reasonable procedure the parties agreed, verifies that when made it was: unique to the signer; capable of identifying him; created by means under his sole control; and linked to the record so that any change would invalidate it (s 18(1)). Digital signatures are the specified security procedure (Second Sch). In proceedings it is then presumed, unless rebutted, that the signature is the guarantor's and was affixed with intent to sign or approve (s 19(2)). A secure record is presumed unaltered since the relevant time (s 19(1)). Without secure status, no presumption arises (s 19(3)), and the lender must prove authenticity. A click-to-sign tool may still qualify if agreed and commercially reasonable. That is judged by the nature of the transaction, the sophistication of the parties, available alternatives, cost and general practice (s 17(2)). Action: use the certificate-based service and record the agreed procedure in the documents.",
+    "rubric": [
+      {
+        "point": "Lists the four s 18(1) conditions verified by a specified or agreed commercially reasonable procedure",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Digital signatures are the specified security procedure (Second Schedule)",
+        "cites": [
+          "c4"
+        ]
+      },
+      {
+        "point": "Presumptions: signature is the person's and affixed with intent; secure record unaltered (s 19(1), (2))",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "No presumption without secure status (s 19(3)); commercial-reasonableness factors (s 17(2))",
+        "cites": [
+          "c7",
+          "c8"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "eta-act",
+        "locator": "s 18(1)",
+        "anchor": "a commercially reasonable security procedure agreed to by the parties involved, it can be verified"
+      },
+      {
+        "id": "c2",
+        "source": "eta-act",
+        "locator": "s 18(1)(c)",
+        "anchor": "using a means under the sole control of the person using it"
+      },
+      {
+        "id": "c3",
+        "source": "eta-act",
+        "locator": "s 18(1)(d)",
+        "anchor": "such that if the record was changed the electronic signature would be invalidated"
+      },
+      {
+        "id": "c4",
+        "source": "eta-act",
+        "locator": "Second Sch para 1",
+        "anchor": "Specified security procedures 1. Digital signatures, as defined in the Third Schedule"
+      },
+      {
+        "id": "c5",
+        "source": "eta-act",
+        "locator": "s 19(2)(b)",
+        "anchor": "affixed by that person with the intention of signing or approving the electronic record"
+      },
+      {
+        "id": "c6",
+        "source": "eta-act",
+        "locator": "s 19(1)",
+        "anchor": "the secure electronic record has not been altered since the specific point in time"
+      },
+      {
+        "id": "c7",
+        "source": "eta-act",
+        "locator": "s 19(3)",
+        "anchor": "nothing in this Part creates any presumption relating to the authenticity and integrity"
+      },
+      {
+        "id": "c8",
+        "source": "eta-act",
+        "locator": "s 17(2)",
+        "anchor": "having regard to the purposes of the procedure and the commercial circumstances at the time"
+      }
+    ],
+    "confusable_with": "eta-04",
+    "time_sec": 180,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "When a guarantor denies signing, the burden of proof is set by the signing method chosen at closing."
+  },
+  {
+    "id": "eta-07",
+    "domain": "Electronic transactions",
+    "topic": "Electronic transferable records · switching to electronic bills of lading",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Trade finance / commodity trading documentation",
+    "prompt": "A Singapore commodity trader wants to move its cargo documentation to electronic bills of lading on a third-party platform. For one cargo, a paper bill has already been issued and must be converted mid-voyage. Its financing bank asks: (i) will the eBL do everything a paper bill does, including possession and transfer; (ii) what must happen to the paper bill; and (iii) can a counterparty be forced onto the platform? Identify the issues under the Electronic Transactions Act.",
+    "model_answer": "(i) Part 2A applies to bills of lading as transferable documents (s 16A(1)). An electronic record meets a rule of law requiring a transferable document if it contains the required information and a reliable method is used to: identify it as the authoritative record; make it capable of control from creation until it ceases to have effect; and retain its integrity (s 16H(1)). Possession is met by a reliable method establishing a person's exclusive control and identifying that person (s 16I(1)). Transfer of possession is met by transfer of control (s 16I(2)). Reliability is presumed where an accredited system of a registered, licensed, accredited or recognised provider is used (s 16O(2)). (ii) On conversion, all information must be accurately reproduced, with a statement indicating the change of medium (s 16M(2)). The paper bill then ceases to have effect and must be made inoperative (s 16M(3)). (iii) No one must use an eBL without consent, though consent may be inferred from conduct (s 16D).",
+    "rubric": [
+      {
+        "point": "Bill of lading is a transferable document; s 16H functional-equivalence requirements (authoritative record, control, integrity)",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Possession = exclusive control; transfer = transfer of control (s 16I)",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Reliability presumption for an accredited system of a recognised provider (s 16O(2))",
+        "cites": [
+          "c6"
+        ]
+      },
+      {
+        "point": "Change of medium: accurate reproduction and statement; paper ceases to have effect and must be made inoperative (s 16M)",
+        "cites": [
+          "c7",
+          "c8"
+        ]
+      },
+      {
+        "point": "Consent required but may be inferred from conduct (s 16D)",
+        "cites": [
+          "c9",
+          "c10"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "eta-act",
+        "locator": "s 16A(1)",
+        "anchor": "(a) a bill of exchange; (b) a promissory note; and (c) a bill of lading"
+      },
+      {
+        "id": "c2",
+        "source": "eta-act",
+        "locator": "s 16H(1)(b)(i)",
+        "anchor": "to identify that electronic record as the authoritative electronic record constituting the electronic transferable record"
+      },
+      {
+        "id": "c3",
+        "source": "eta-act",
+        "locator": "s 16H(1)(b)(ii)",
+        "anchor": "to render that electronic record capable of being subject to control from its creation"
+      },
+      {
+        "id": "c4",
+        "source": "eta-act",
+        "locator": "s 16I(1)(a)",
+        "anchor": "to establish exclusive control of that electronic transferable record by a person"
+      },
+      {
+        "id": "c5",
+        "source": "eta-act",
+        "locator": "s 16I(2)",
+        "anchor": "through the transfer of control over the electronic transferable record to another person"
+      },
+      {
+        "id": "c6",
+        "source": "eta-act",
+        "locator": "s 16O(2)",
+        "anchor": "accredited electronic transferable records management system provided by a provider that is registered"
+      },
+      {
+        "id": "c7",
+        "source": "eta-act",
+        "locator": "s 16M(2)(b)",
+        "anchor": "a statement indicating a change of medium must be inserted in the electronic transferable record"
+      },
+      {
+        "id": "c8",
+        "source": "eta-act",
+        "locator": "s 16M(3)",
+        "anchor": "ceases to have any effect or validity; and"
+      },
+      {
+        "id": "c9",
+        "source": "eta-act",
+        "locator": "s 16D(1)",
+        "anchor": "requires a person to use an electronic transferable record without the person's consent"
+      },
+      {
+        "id": "c10",
+        "source": "eta-act",
+        "locator": "s 16D(2)",
+        "anchor": "use an electronic transferable record may be inferred from the person's conduct"
+      }
+    ],
+    "time_sec": 240,
+    "difficulty": 3,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Banks will not finance against an eBL unless control, conversion and platform reliability are nailed down in the deal papers."
+  },
+  {
+    "id": "eta-08",
+    "domain": "Electronic transactions",
+    "topic": "Network service providers · liability for third-party material",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Hosting / CDN provider complaints handling",
+    "prompt": "Your client is a Singapore cloud hosting and CDN provider. It receives three complaints: (1) a customer's blog, cached on its servers, defames a businessman; (2) another customer's site streams pirated films; (3) a product page uploaded by the client's own wholly-owned marketing subsidiary discloses a former employee's personal data. It also receives an IMDA-style blocking direction for one site. Identify the Electronic Transactions Act issues on the client's exposure.",
+    "model_answer": "Section 26(1) shields a network service provider from civil and criminal liability for third-party electronic material to which it merely provides access. The liability must be founded on publication or distribution of the material, or on infringement of rights in it. 'Provides access' includes automatic and temporary storage for providing access (s 26(4)), so caching is covered. (1) Defamation is founded on publication, so the shield applies. (2) It does not cover liability under the Copyright Act 2021 for a rights infringement as defined in s 97 of that Act (s 26(3)(d)). That Act's own regime governs. (3) 'Third-party' means a person over whom the provider has no effective control (s 26(4)). A wholly-owned subsidiary is likely within the client's control, so neither the s 26(1) shield nor the PDPA shield in s 26(2) is safely available. The shield also does not affect obligations to remove or block material under written law or a court order (s 26(3)(c)), or contractual obligations (s 26(3)(a)). Comply with the blocking direction.",
+    "rubric": [
+      {
+        "point": "s 26(1) shield for third-party material to which the NSP merely provides access; caching included (s 26(4))",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "Defamatory blog: liability founded on publication, within the shield",
+        "cites": [
+          "c3"
+        ]
+      },
+      {
+        "point": "Copyright Act 2021 rights infringement is carved out (s 26(3)(d))",
+        "cites": [
+          "c4"
+        ]
+      },
+      {
+        "point": "Subsidiary's material: 'third-party' requires no effective control, so the ss 26(1) and 26(2) shields are unlikely to apply",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "Blocking/removal obligations under written law or court order and contract are unaffected (s 26(3))",
+        "cites": [
+          "c7",
+          "c8"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "eta-act",
+        "locator": "s 26(1)",
+        "anchor": "electronic records to which the network service provider merely provides access"
+      },
+      {
+        "id": "c2",
+        "source": "eta-act",
+        "locator": "s 26(4)",
+        "anchor": "automatic and temporary storage of the third-party material for the purpose of providing access"
+      },
+      {
+        "id": "c3",
+        "source": "eta-act",
+        "locator": "s 26(1)(a)",
+        "anchor": "the making, publication, dissemination or distribution of such materials"
+      },
+      {
+        "id": "c4",
+        "source": "eta-act",
+        "locator": "s 26(3)(d)",
+        "anchor": "under the Copyright Act 2021 in respect of a rights infringement"
+      },
+      {
+        "id": "c5",
+        "source": "eta-act",
+        "locator": "s 26(4)",
+        "anchor": "means a person over whom the provider has no effective control"
+      },
+      {
+        "id": "c6",
+        "source": "eta-act",
+        "locator": "s 26(2)",
+        "anchor": "shall not be subject to any liability under the Personal Data Protection Act 2012"
+      },
+      {
+        "id": "c7",
+        "source": "eta-act",
+        "locator": "s 26(3)(c)",
+        "anchor": "imposed under any written law or by a court to remove, block or deny access"
+      },
+      {
+        "id": "c8",
+        "source": "eta-act",
+        "locator": "s 26(3)(a)",
+        "anchor": "Nothing in this section affects — (a) any obligation founded on contract"
+      }
+    ],
+    "time_sec": 240,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Hosting and platform clients assume a blanket safe harbour; copyright, group-company content and takedown orders sit outside it."
+  }
+]

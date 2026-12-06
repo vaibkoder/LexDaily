@@ -1,0 +1,2093 @@
+[
+  {
+    "id": "ip-26",
+    "domain": "Intellectual property",
+    "topic": "Copyright · first ownership of commissioned and employee works after 21 November 2021",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Brand / app launch; creative agency engagements",
+    "prompt": "In 2024 your client, a Singapore fintech, paid a freelance studio to design its app icons and illustrations, shoot product photos and produce a launch video. The studio arranged and ran the video shoot. The purchase order says nothing about IP. The fintech's in-house developer, an employee, wrote the app's code during work hours. The fintech now wants to license the video to a partner bank and use the icons across its products. Who owns what under the Copyright Act 2021, and what should it do now?",
+    "model_answer": "Code: made by an employee in the course of a contract of service, so the employer is first owner (s 134(3)), subject to any contrary written agreement (s 134(5)). Freelance work: the commissioning rule in s 135 applies only to agreements made before 21 November 2021 (s 135(1)(a)). For this 2024 engagement the defaults apply. The author owns authorial works such as the icons, illustrations and photographs (s 133(1)(a)). If studio employees made them, the studio owns them (s 134(3)). The film belongs to its maker (s 133(1)(d)), the person who undertook the arrangements needed to make it (s 26): here, likely the studio. Paying the fee does not change this; only a contrary intention in a written agreement does (s 133(3)(a)). Fix: take a written assignment signed by the studio as assignor (s 138). For future deliverables, assign future copyright, which then vests in the client when it comes into existence (s 140(2)). Do not license the video to the bank until the assignment is signed.",
+    "rubric": [
+      {
+        "point": "Employee's code: employer is first owner (s 134(3))",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "s 135 commissioning rule applies only to pre-21 November 2021 agreements; post-2021 default is the author (s 133(1)(a))",
+        "cites": [
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Film: maker (the person undertaking the arrangements) is first owner",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Only a written agreement shifts ownership; take a signed written assignment, including future copyright",
+        "cites": [
+          "c6",
+          "c7",
+          "c8",
+          "c9"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "ca-2021",
+        "locator": "s 134(3)",
+        "anchor": "the employer is the first owner of any copyright in the relevant work"
+      },
+      {
+        "id": "c2",
+        "source": "ca-2021",
+        "locator": "s 135(1)(a)",
+        "anchor": "entered into an agreement with another party (Y) before 21 November 2021"
+      },
+      {
+        "id": "c3",
+        "source": "ca-2021",
+        "locator": "s 133(1)(a)",
+        "anchor": "in the case of an authorial work — subject to subsection (2), the author"
+      },
+      {
+        "id": "c4",
+        "source": "ca-2021",
+        "locator": "s 133(1)(d)",
+        "anchor": "in the case of a film — the maker of the film"
+      },
+      {
+        "id": "c5",
+        "source": "ca-2021",
+        "locator": "s 26",
+        "anchor": "the person who undertakes the arrangements needed to make the film"
+      },
+      {
+        "id": "c6",
+        "source": "ca-2021",
+        "locator": "s 133(3)(a)",
+        "anchor": "any written agreement made on or after 21 November 2021 by the person"
+      },
+      {
+        "id": "c7",
+        "source": "ca-2021",
+        "locator": "s 138",
+        "anchor": "An assignment of copyright is valid only if it is"
+      },
+      {
+        "id": "c8",
+        "source": "ca-2021",
+        "locator": "s 138(b)",
+        "anchor": "signed by or on behalf of the assignor"
+      },
+      {
+        "id": "c9",
+        "source": "ca-2021",
+        "locator": "s 140(2)(a)",
+        "anchor": "vest in the assignee or the assignee's successor in title, as the case may be"
+      }
+    ],
+    "confusable_with": "ip-27",
+    "time_sec": 210,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Since the 2021 Act, a client that pays for photos or video without a written IP clause usually does not own them."
+  },
+  {
+    "id": "ip-27",
+    "domain": "Intellectual property",
+    "topic": "Copyright · agency IP clause: assignment, moral rights and exclusive licence formalities",
+    "category": "hypothetical",
+    "format": "clause-clinic",
+    "practice_context": "Creative agency / rebrand agreements (client side)",
+    "prompt": "Your client, a Singapore consumer brand, is engaging a creative agency for a rebrand. The agency uses freelance illustrators. Review the agency's draft IP clause below from the brand's side under the Copyright Act 2021.",
+    "clause": "10.1 All intellectual property in the Deliverables shall vest in Client upon payment in full of all Fees. 10.2 Agency hereby assigns to Client all moral rights in the Deliverables. 10.3 Agency grants Client an exclusive licence to use Agency's pre-existing templates incorporated in the Deliverables; the parties may confirm the scope of that licence by exchange of emails.",
+    "model_answer": "10.1: 'shall vest upon payment' is a promise to assign later, not an assignment. Use present words assigning existing and future copyright. A future copyright may be assigned by its prospective owner (s 140(1)). The assignment must be in writing and signed by the assignor (s 138). Freelancers are first owners as authors (s 133(1)(a)), so the agency must first take signed assignments from each of them. 10.2: moral rights are personal and not assignable (s 386), and they belong to the individual authors, not the agency. Take formal waivers, written and signed by each author (s 382(3)). A waiver in favour of the copyright owner is presumed to extend to its licensees and successors in title (s 382(5)). 10.3: an exclusive licence is valid only if in writing and signed by or on behalf of the owner (s 142). An email exchange can meet writing and signature requirements under the ETA if accessible for later reference and it identifies the signer and their intention (ss 7, 8).",
+    "rubric": [
+      {
+        "point": "10.1: replace the future-vesting promise with a present assignment of existing and future copyright, in signed writing",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Chain of title: freelancers own as authors, so the agency needs their assignments",
+        "cites": [
+          "c4"
+        ]
+      },
+      {
+        "point": "10.2: moral rights are not assignable; take formal written, signed waivers from each author, which extend to licensees and successors",
+        "cites": [
+          "c5",
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "10.3: exclusive licence must be in writing and signed (s 142); emails may satisfy ETA ss 7 and 8",
+        "cites": [
+          "c8",
+          "c9",
+          "c10",
+          "c11"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "ca-2021",
+        "locator": "s 140(1)",
+        "anchor": "A future copyright may be assigned by the person who would be the copyright owner"
+      },
+      {
+        "id": "c2",
+        "source": "ca-2021",
+        "locator": "s 138",
+        "anchor": "An assignment of copyright is valid only if it is"
+      },
+      {
+        "id": "c3",
+        "source": "ca-2021",
+        "locator": "s 138(b)",
+        "anchor": "signed by or on behalf of the assignor"
+      },
+      {
+        "id": "c4",
+        "source": "ca-2021",
+        "locator": "s 133(1)(a)",
+        "anchor": "in the case of an authorial work — subject to subsection (2), the author"
+      },
+      {
+        "id": "c5",
+        "source": "ca-2021",
+        "locator": "s 386",
+        "anchor": "personal to him or her; and (b) not assignable"
+      },
+      {
+        "id": "c6",
+        "source": "ca-2021",
+        "locator": "s 382(3)",
+        "anchor": "made in writing; and (b) signed by the author"
+      },
+      {
+        "id": "c7",
+        "source": "ca-2021",
+        "locator": "s 382(5)",
+        "anchor": "is presumed to extend to the person's licensees and successors in title"
+      },
+      {
+        "id": "c8",
+        "source": "ca-2021",
+        "locator": "s 142",
+        "anchor": "An exclusive licence of a copyright is valid only if it is"
+      },
+      {
+        "id": "c9",
+        "source": "ca-2021",
+        "locator": "s 142(b)",
+        "anchor": "signed by or on behalf of the owner or prospective owner of the copyright"
+      },
+      {
+        "id": "c10",
+        "source": "eta-act",
+        "locator": "ETA s 7",
+        "anchor": "contained in the electronic record is accessible so as to be usable for subsequent reference"
+      },
+      {
+        "id": "c11",
+        "source": "eta-act",
+        "locator": "ETA s 8(a)",
+        "anchor": "a method is used to identify the person and to indicate that person's intention"
+      }
+    ],
+    "confusable_with": "ip-26",
+    "time_sec": 240,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Agency paper routinely 'assigns' moral rights and defers vesting; both leave the brand without clean title at launch."
+  },
+  {
+    "id": "ip-28",
+    "domain": "Intellectual property",
+    "topic": "Copyright · the author's right to be identified (moral rights)",
+    "category": "hypothetical",
+    "format": "explain-it",
+    "practice_context": "Marketing collateral and website content",
+    "prompt": "The marketing director of a Singapore property developer asks: 'We use freelance photographers and copywriters for brochures and our website. Our in-house designers produce most of the artwork, and our IT team built the web app. Do we now have to credit all these people? How, and what happens if we don't?' Explain the Copyright Act 2021 position in terms she can act on.",
+    "model_answer": "Authors now have a moral right to be identified (s 371). For photographs and other artistic works, it arises whenever the developer publishes the work or communicates a visual image of it to the public, which covers the website (s 372(3)). For copywriters' literary works, publishing or communicating to the public triggers it (s 372(1)). Credit authors in the way they have asked, if reasonable, and otherwise by any reasonable form of identification. The credit must be clear and reasonably prominent (s 373(2), (4)). Exceptions: computer programs, so no credit for the IT team's app; and works made in the course of employment where the employer is first owner, so none for in-house designers (s 375). There is also no duty where the author's identity is not known and could not reasonably be ascertained (s 374). For freelancers, take a formal written, signed waiver (s 382(3)). Otherwise an author may seek an injunction and damages. The court weighs, among other things, the cost of identifying the author (s 385).",
+    "rubric": [
+      {
+        "point": "States the right to be identified and when it arises for artistic and literary works",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "How: author's stated preference if reasonable, else any reasonable form; clear and reasonably prominent",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Exceptions: computer programs, employee works owned by employer, author not ascertainable",
+        "cites": [
+          "c6",
+          "c7",
+          "c8"
+        ]
+      },
+      {
+        "point": "Freelancers: formal written signed waiver; otherwise injunction/damages with identification cost a factor",
+        "cites": [
+          "c9",
+          "c10"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "ca-2021",
+        "locator": "s 371(1)",
+        "anchor": "the author of an authorial work has the moral right to be so identified"
+      },
+      {
+        "id": "c2",
+        "source": "ca-2021",
+        "locator": "s 372(3)(c)",
+        "anchor": "communicates a visual image of the work to the public"
+      },
+      {
+        "id": "c3",
+        "source": "ca-2021",
+        "locator": "s 372(1)",
+        "anchor": "A person must identify the author of a dramatic or literary work"
+      },
+      {
+        "id": "c4",
+        "source": "ca-2021",
+        "locator": "s 373(2)(b)",
+        "anchor": "in any other case, by any reasonable form of identification"
+      },
+      {
+        "id": "c5",
+        "source": "ca-2021",
+        "locator": "s 373(4)",
+        "anchor": "In every case, the identification must be clear and reasonably prominent"
+      },
+      {
+        "id": "c6",
+        "source": "ca-2021",
+        "locator": "s 375(a)",
+        "anchor": "371 does not apply in relation to the following authorial works: (a) a computer program"
+      },
+      {
+        "id": "c7",
+        "source": "ca-2021",
+        "locator": "s 375(b)",
+        "anchor": "the work is made by the author in the course of his or her employment"
+      },
+      {
+        "id": "c8",
+        "source": "ca-2021",
+        "locator": "s 374(1)(c)",
+        "anchor": "could not reasonably be ascertained by the person"
+      },
+      {
+        "id": "c9",
+        "source": "ca-2021",
+        "locator": "s 382(3)",
+        "anchor": "made in writing; and (b) signed by the author"
+      },
+      {
+        "id": "c10",
+        "source": "ca-2021",
+        "locator": "s 385(2)(d)",
+        "anchor": "the cost or difficulty (if any) of identifying the author"
+      }
+    ],
+    "confusable_with": "ip-27",
+    "time_sec": 150,
+    "difficulty": 1,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "The 2021 identification right is new; freelance engagement templates that predate it rarely carry a waiver."
+  },
+  {
+    "id": "ip-29",
+    "domain": "Intellectual property",
+    "topic": "Copyright · computational data analysis exception for AI training",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "AI start-up data sourcing",
+    "prompt": "A Singapore start-up is training a legal-research AI model. It plans to: (1) copy articles from free news sites whose terms of use ban 'text and data mining'; (2) bulk-download a subscription case database using a login borrowed from a partner law firm; (3) add e-books from a shadow-library site it knows hosts pirated copies; (4) share the training corpus with a university research partner, and license the corpus itself to a commercial customer. Identify the Copyright Act 2021 issues for each step.",
+    "model_answer": "Using works to improve a program's functioning, such as model training, is computational data analysis (s 243(b)). Copying for it, including storing the copy (s 244(3)), is a permitted use only if every s 244(2) condition is met. These include using the copy for no other purpose. (1) A term excluding or restricting the CDA permitted use is void (s 187(1)(c)), so the 'no TDM' ban does not defeat the exception. (2) There is no lawful access if the first copy is accessed by circumventing paywalls or in breach of a database's terms of use, ignoring void terms (s 244(2)(d), illustrations). A borrowed login goes to access, so this step likely fails. (3) Where the first copy is infringing, the exception is available only if X does not know this (s 244(2)(e)). A known shadow library fails. (4) Supply is permitted only to verify results or for collaborative research or study relating to the analysis (s 244(2)(c)). The university may fit; licensing the corpus commercially does not.",
+    "rubric": [
+      {
+        "point": "Model training is CDA; copying and storage permitted only if all s 244(2) conditions, including no other use, are met",
+        "cites": [
+          "c1",
+          "c2",
+          "c9"
+        ]
+      },
+      {
+        "point": "(1) 'No TDM' term void to the extent it restricts CDA (s 187)",
+        "cites": [
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "(2) Paywall circumvention or breach of database terms means no lawful access",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "(3) Knowingly infringing source copy fails s 244(2)(e)",
+        "cites": [
+          "c7"
+        ]
+      },
+      {
+        "point": "(4) Sharing only for verification or collaborative research; commercial licensing of the corpus is outside",
+        "cites": [
+          "c8"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "ca-2021",
+        "locator": "s 243(b)",
+        "anchor": "using the work or recording as an example of a type of information or data"
+      },
+      {
+        "id": "c2",
+        "source": "ca-2021",
+        "locator": "s 244(3)",
+        "anchor": "making a copy includes a reference to storing or retaining the copy"
+      },
+      {
+        "id": "c3",
+        "source": "ca-2021",
+        "locator": "s 187(1)",
+        "anchor": "Any contract term is void to the extent that it purports, directly or indirectly"
+      },
+      {
+        "id": "c4",
+        "source": "ca-2021",
+        "locator": "s 187(1)(c)",
+        "anchor": "(b) Division 7 (computer programs); (c) Division 8 (computational data analysis); or"
+      },
+      {
+        "id": "c5",
+        "source": "ca-2021",
+        "locator": "s 244(2)(d), illustration (a)",
+        "anchor": "accessed the first copy by circumventing paywalls"
+      },
+      {
+        "id": "c6",
+        "source": "ca-2021",
+        "locator": "s 244(2)(d), illustration (b)",
+        "anchor": "in breach of the terms of use of a database"
+      },
+      {
+        "id": "c7",
+        "source": "ca-2021",
+        "locator": "s 244(2)(e)(ii)",
+        "anchor": "the first copy is an infringing copy but — (A) X does not know this"
+      },
+      {
+        "id": "c8",
+        "source": "ca-2021",
+        "locator": "s 244(2)(c)(ii)",
+        "anchor": "collaborative research or study relating to the purpose of the computational data analysis"
+      },
+      {
+        "id": "c9",
+        "source": "ca-2021",
+        "locator": "s 244(2)(b)",
+        "anchor": "X does not use the copy for any other purpose"
+      }
+    ],
+    "confusable_with": "ip-32",
+    "time_sec": 240,
+    "difficulty": 3,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "AI clients assume the CDA exception covers any scraping; lawful access and onward sharing are where it fails."
+  },
+  {
+    "id": "ip-30",
+    "domain": "Intellectual property",
+    "topic": "Copyright · fair use factors and sufficient acknowledgment",
+    "category": "operative",
+    "format": "framework",
+    "practice_context": "In-house content and communications review",
+    "prompt": "Your client's in-house content team wants a checklist before relying on fair use. This week it wants to quote three paragraphs from a competitor's white paper in a critical blog post, and to run a news agency's photo of a product recall in its customer newsletter. Set out, step by step, how to assess fair use under the Copyright Act 2021, including the acknowledgment rules, and apply the steps to both uses.",
+    "model_answer": "Step 1: fair use is a permitted use (s 190(1)), so not an infringement (s 183(1)). Step 2: weigh all relevant matters, including (s 191): (a) the purpose and character of the use, including whether it is commercial or for non-profit education; (b) the nature of the work; (c) the amount and substantiality used; and (d) the effect on the potential market for, or value of, the work. Step 3: a use for criticism or review is not fair unless the work is sufficiently acknowledged (s 192(2)). News reporting needs acknowledgment unless it is impossible for practical or other reasons (s 192(1)). Step 4: sufficient acknowledgment identifies the work by title or description, and the author. The author need not be named if unidentified or if they have asked not to be (s 189). Applying: the blog quote is review; keep it short and credit the paper and author. The newsletter photo is commercial and uses the whole work, weighing against fairness under (a), (c) and (d). License it.",
+    "rubric": [
+      {
+        "point": "Fair use is a permitted use and so not infringement",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "Lists the four s 191 factors, including commercial character, amount used and market effect",
+        "cites": [
+          "c3",
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Criticism/review requires sufficient acknowledgment; news reporting unless impossible (s 192)",
+        "cites": [
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "Sufficient acknowledgment = title/description plus author, with exceptions (s 189)",
+        "cites": [
+          "c8",
+          "c9"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "ca-2021",
+        "locator": "s 190(1)",
+        "anchor": "permitted use of a work to make a fair use of the work"
+      },
+      {
+        "id": "c2",
+        "source": "ca-2021",
+        "locator": "s 183(1)",
+        "anchor": "the act is not an infringement of any copyright in the work"
+      },
+      {
+        "id": "c3",
+        "source": "ca-2021",
+        "locator": "s 191(a)",
+        "anchor": "including whether the use is of a commercial nature or is for non-profit educational purposes"
+      },
+      {
+        "id": "c4",
+        "source": "ca-2021",
+        "locator": "s 191(c)",
+        "anchor": "the amount and substantiality of the portion used in relation to the whole work"
+      },
+      {
+        "id": "c5",
+        "source": "ca-2021",
+        "locator": "s 191(d)",
+        "anchor": "the effect of the use upon the potential market for, or value of, the work"
+      },
+      {
+        "id": "c6",
+        "source": "ca-2021",
+        "locator": "s 192(2)",
+        "anchor": "the use is not fair unless the work or performance is sufficiently acknowledged"
+      },
+      {
+        "id": "c7",
+        "source": "ca-2021",
+        "locator": "s 192(1)(b)",
+        "anchor": "sufficient acknowledgment is impossible for reasons of practicality or otherwise"
+      },
+      {
+        "id": "c8",
+        "source": "ca-2021",
+        "locator": "s 189(1)(a)",
+        "anchor": "the work by its title or other description; and"
+      },
+      {
+        "id": "c9",
+        "source": "ca-2021",
+        "locator": "s 189(2)(b)",
+        "anchor": "previously agreed or directed that his or her name is not to be acknowledged"
+      }
+    ],
+    "time_sec": 180,
+    "difficulty": 1,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Comms teams treat 'fair use' as a label; the acknowledgment condition is the easy fix they most often miss."
+  },
+  {
+    "id": "ip-31",
+    "domain": "Intellectual property",
+    "topic": "Copyright · rights management information and technological measures",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Digital agency / e-commerce product review",
+    "prompt": "Your client, a Singapore digital-marketing agency, has two problems. (1) Its designers routinely strip the photographer and licence-terms metadata from stock images before using them in client campaigns, some beyond the licence scope. (2) Its e-commerce arm sells a browser plug-in that lets buyers watch streaming films from other regions and, for some services, skip log-in and subscription checks entirely. The product page advertises 'watch anything, no subscription'. Identify the Copyright Act 2021 exposure.",
+    "model_answer": "(1) Metadata identifying the author or owner, or stating terms of use, is rights management information (s 409(a)). Knowingly removing or altering it without authority infringes where the person knows or ought reasonably to know this will induce, enable, facilitate or conceal an infringement (s 411). Stripping credits from images used beyond the licence meets that test. Distributing or communicating the stripped copies is a separate infringement (s 413). Remedies include statutory damages at the claimant's election (s 416). (2) Log-in and subscription checks are access control measures (s 423). Dealing in a device promoted, advertised or marketed for circumvention infringes (s 426(2)(b)(i)); the 'no subscription' advertising supplies that. Dealing is wilful where the promotion is done or authorised by the dealer personally (s 426(3)(a)). That matters because damages and statutory damages are unavailable for non-wilful dealing (s 438(2)). Region-unlocking differs: the Act does not stop selling a device defeating a measure whose sole purpose is film market segmentation (s 424(3)). Stop stripping metadata; remove the bypass function and advertising.",
+    "rubric": [
+      {
+        "point": "Metadata is RMI; knowing removal without authority, with reason to know it facilitates infringement, infringes s 411",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Dealing in copies after RMI removal is a separate infringement; statutory damages available (ss 413, 416)",
+        "cites": [
+          "c4",
+          "c8"
+        ]
+      },
+      {
+        "point": "Log-in/subscription checks are access control measures; marketing a bypass device infringes s 426",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "Own advertising makes the dealing wilful, so damages/statutory damages are available (ss 426(3), 438(2))",
+        "cites": [
+          "c9",
+          "c10"
+        ]
+      },
+      {
+        "point": "Region-unlocking carve-out for film market-segmentation measures (s 424(3))",
+        "cites": [
+          "c7"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "ca-2021",
+        "locator": "s 409(a)(iii)",
+        "anchor": "information about the terms and conditions of use of the copy"
+      },
+      {
+        "id": "c2",
+        "source": "ca-2021",
+        "locator": "s 411(a)",
+        "anchor": "knowingly removes or alters any rights management information relating to a protected copy"
+      },
+      {
+        "id": "c3",
+        "source": "ca-2021",
+        "locator": "s 411(c)",
+        "anchor": "will induce, enable, facilitate or conceal a rights infringement relating to the protected copy"
+      },
+      {
+        "id": "c4",
+        "source": "ca-2021",
+        "locator": "s 413(a)",
+        "anchor": "the rights management information relating to protected copies has been removed or altered"
+      },
+      {
+        "id": "c5",
+        "source": "ca-2021",
+        "locator": "s 423",
+        "anchor": "in the normal course of its operation, effectively controls access to a protected copy"
+      },
+      {
+        "id": "c6",
+        "source": "ca-2021",
+        "locator": "s 426(2)(b)(i)",
+        "anchor": "is promoted, advertised or marketed for the purpose of circumventing the technological measure"
+      },
+      {
+        "id": "c7",
+        "source": "ca-2021",
+        "locator": "s 424(3)(a)",
+        "anchor": "the sole purpose of the measure is to control market segmentation for access to films"
+      },
+      {
+        "id": "c8",
+        "source": "ca-2021",
+        "locator": "s 416(1)(d)",
+        "anchor": "if the claimant so elects, statutory damages; and"
+      },
+      {
+        "id": "c9",
+        "source": "ca-2021",
+        "locator": "s 426(3)(a)",
+        "anchor": "the promotion, advertising or marketing is — (i) done by X personally"
+      },
+      {
+        "id": "c10",
+        "source": "ca-2021",
+        "locator": "s 438(2)",
+        "anchor": "not available against a defendant who deals in a circumventing device or service"
+      }
+    ],
+    "time_sec": 240,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Metadata stripping and 'unblocker' products are routine in digital agencies and create liability separate from copying."
+  },
+  {
+    "id": "ip-32",
+    "domain": "Intellectual property",
+    "topic": "Copyright · contracting out of permitted uses (ss 186–188)",
+    "category": "operative",
+    "format": "distinguish",
+    "practice_context": "Data and content licence review",
+    "prompt": "You are reviewing a data vendor's licence. Which ONE of these terms is void regardless of whether it was individually negotiated or is fair and reasonable?",
+    "options": [
+      "An individually negotiated clause in an enterprise database licence excluding fair use for the licensee's commercial research.",
+      "A clause in the vendor's standard online terms prohibiting copying of the database for computational data analysis.",
+      "A clause choosing English law as the governing law of the licence.",
+      "A clause limiting the licence to 50 named users."
+    ],
+    "answer_index": 1,
+    "model_answer": "B. A contract term is void to the extent it purports, directly or indirectly, to exclude or restrict a permitted use under Division 8, computational data analysis (s 187(1)(c)). This applies to contracts made before, on or after 21 November 2021 (s 187(3)). A is potentially valid. A rights owner may by contract exclude or restrict a permitted use such as fair use (s 186(1)), but only in an individually negotiated contract, and only if the term is fair and reasonable (s 186(2)). Relevant matters include relative bargaining strength, any inducement, notice of the term, and whether the contract is workable without it (s 186(3)). C is void only if the foreign law would exclude or restrict a permitted use and the term was imposed wholly or mainly to evade it, or a Singapore-resident consumer is involved (s 188(1)). A bare choice of English law is not caught. D restricts the scope of the licence, not a permitted use.",
+    "rubric": [
+      {
+        "point": "Identifies B: terms restricting CDA are void (s 187(1)(c)), whenever the contract was made",
+        "cites": [
+          "c1",
+          "c2",
+          "c7"
+        ]
+      },
+      {
+        "point": "A: fair-use exclusion valid only if individually negotiated and fair and reasonable (s 186)",
+        "cites": [
+          "c3",
+          "c4",
+          "c5",
+          "c8"
+        ]
+      },
+      {
+        "point": "C: foreign choice of law void only if evasive or a consumer case (s 188)",
+        "cites": [
+          "c6"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "ca-2021",
+        "locator": "s 187(1)",
+        "anchor": "Any contract term is void to the extent that it purports, directly or indirectly"
+      },
+      {
+        "id": "c2",
+        "source": "ca-2021",
+        "locator": "s 187(1)(c)",
+        "anchor": "(b) Division 7 (computer programs); (c) Division 8 (computational data analysis); or"
+      },
+      {
+        "id": "c3",
+        "source": "ca-2021",
+        "locator": "s 186(1)",
+        "anchor": "exclude or restrict the application of a permitted use to that person"
+      },
+      {
+        "id": "c4",
+        "source": "ca-2021",
+        "locator": "s 186(2)(a)",
+        "anchor": "the contract is individually negotiated; and"
+      },
+      {
+        "id": "c5",
+        "source": "ca-2021",
+        "locator": "s 186(2)(b)",
+        "anchor": "the term is fair and reasonable, having regard to the circumstances"
+      },
+      {
+        "id": "c6",
+        "source": "ca-2021",
+        "locator": "s 188(1)(b)(i)",
+        "anchor": "imposed wholly or mainly for the purpose of evading the operation of any permitted use"
+      },
+      {
+        "id": "c7",
+        "source": "ca-2021",
+        "locator": "s 187(3)",
+        "anchor": "This section applies to any contract made before, on or after 21 November 2021"
+      },
+      {
+        "id": "c8",
+        "source": "ca-2021",
+        "locator": "s 186(3)(a)",
+        "anchor": "the strength of the bargaining positions of the parties relative to each other"
+      }
+    ],
+    "confusable_with": "ip-29",
+    "time_sec": 90,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Vendor paper routinely bans text-and-data mining; knowing which restrictions are void changes the negotiation."
+  },
+  {
+    "id": "ip-33",
+    "domain": "Intellectual property",
+    "topic": "Copyright · remedies, statutory damages and groundless threats",
+    "category": "operative",
+    "format": "rule",
+    "practice_context": "Pre-action letters of demand",
+    "prompt": "A photo-agency client has found 30 of its photographs on an online retailer's product pages. Before sending a letter of demand, it asks: what remedies can it claim, how do statutory damages work, what if the retailer says it did not know, and what risk does the letter itself carry? State the Copyright Act 2021 rules.",
+    "model_answer": "Remedies include an injunction, damages (including additional damages), an account of profits, statutory damages if the claimant elects, and delivery up and disposal orders (s 305(1)). Damages, an account and statutory damages are mutually exclusive (s 305(2)). An account may top up damages only for profits not already counted (s 305(3)). Additional damages may be ordered where appropriate, having regard to flagrancy and the defendant's benefit (s 307). Statutory damages are capped at $10,000 per work and $200,000 for all works in the action (s 308(2)). The aggregate cap falls away if actual loss above $200,000 is proved (s 308(3)). Innocence: no damages if the retailer did not know and could not reasonably have known it was infringing, but other remedies, including an account of profits, remain (s 306). The letter: threatening proceedings exposes the agency to a declaration, injunction and damages unless it proves infringement (s 499(3), (4)). Merely notifying that copyright exists is not a threat (s 499(7)(c)). Section 499(6) protects the solicitor, not the client.",
+    "rubric": [
+      {
+        "point": "Lists s 305 remedies; damages, account and statutory damages mutually exclusive",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "Additional damages for flagrancy and benefit (s 307)",
+        "cites": [
+          "c3"
+        ]
+      },
+      {
+        "point": "Statutory damages caps: $10,000 per work, $200,000 aggregate unless higher actual loss proved",
+        "cites": [
+          "c4",
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "Innocent infringement bars damages but not other remedies such as an account (s 306)",
+        "cites": [
+          "c7",
+          "c8"
+        ]
+      },
+      {
+        "point": "Groundless threats: relief unless infringement proved; mere notification is not a threat; solicitor protected",
+        "cites": [
+          "c9",
+          "c10",
+          "c11",
+          "c12"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "ca-2021",
+        "locator": "s 305(1)(d)",
+        "anchor": "if the claimant so elects, statutory damages in accordance with section 308"
+      },
+      {
+        "id": "c2",
+        "source": "ca-2021",
+        "locator": "s 305(2)",
+        "anchor": "the remedies in subsection (1)(b), (c) and (d) are mutually exclusive"
+      },
+      {
+        "id": "c3",
+        "source": "ca-2021",
+        "locator": "s 307",
+        "anchor": "The Court may order additional damages for a rights infringement if it is appropriate"
+      },
+      {
+        "id": "c4",
+        "source": "ca-2021",
+        "locator": "s 308(2)(a)",
+        "anchor": "$10,000 for each work or performance that is the subject of the action"
+      },
+      {
+        "id": "c5",
+        "source": "ca-2021",
+        "locator": "s 308(2)(b)",
+        "anchor": "$200,000 for all the works that are the subject of the action"
+      },
+      {
+        "id": "c6",
+        "source": "ca-2021",
+        "locator": "s 308(3)",
+        "anchor": "actual loss for all the works or performances that are the subject of the action"
+      },
+      {
+        "id": "c7",
+        "source": "ca-2021",
+        "locator": "s 306(1)",
+        "anchor": "could not reasonably have known that the act is a rights infringement"
+      },
+      {
+        "id": "c8",
+        "source": "ca-2021",
+        "locator": "s 306(2)",
+        "anchor": "does not prevent the Court from ordering any other remedy (including an account of profits)"
+      },
+      {
+        "id": "c9",
+        "source": "ca-2021",
+        "locator": "s 499(4)",
+        "anchor": "X proves that the acts in respect of which X has threatened proceedings are"
+      },
+      {
+        "id": "c10",
+        "source": "ca-2021",
+        "locator": "s 499(7)(c)",
+        "anchor": "the mere notification of the existence of a copyright is not a threat of proceedings"
+      },
+      {
+        "id": "c11",
+        "source": "ca-2021",
+        "locator": "s 499(6)",
+        "anchor": "does not make an advocate and solicitor liable for anything done by him or her"
+      },
+      {
+        "id": "c12",
+        "source": "ca-2021",
+        "locator": "s 499(3)(a)",
+        "anchor": "obtain a declaration to the effect that the threat is unjustifiable"
+      }
+    ],
+    "time_sec": 150,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Statutory damages and the threats action both shape the letter of demand before a claim is ever filed."
+  },
+  {
+    "id": "ip-34",
+    "domain": "Intellectual property",
+    "topic": "Trade marks · infringement defences: own name, descriptive use, prior continuous use",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Pre-action enforcement triage",
+    "prompt": "Your client owns the Singapore registration for HARBOUR (word) for coffee, coffee capsules and café services, registered in 2019 and used since then. It wants to sue four businesses: (1) 'Harbour Tan's Kitchen', run by a Mr Harbour Tan; (2) a roaster selling 'Harbourfront-roasted beans', naming the district where it roasts; (3) a hawker stall that has traded continuously as 'Harbour Kopi' since 2014; (4) an online shop selling reusable capsules 'compatible with HARBOUR coffee machines and pods'. Assess each target's likely defence under the Trade Marks Act.",
+    "model_answer": "Each defence operates despite s 27. (1) Own name: using one's own name or place of business name does not infringe (s 28(1)(a)(i)). Like all s 28(1) defences, it applies only if the use accords with honest practices in industrial or commercial matters. Copied stylisation or get-up would undercut honesty. (2) Descriptive use: a sign indicating geographical origin or another characteristic of the goods is protected (s 28(1)(b)(i)), subject to honest practices. Plain 'Harbourfront-roasted' likely qualifies; a HARBOUR-style logo would not. (3) Prior continuous use: a complete defence covers an unregistered similar mark continuously used for the same goods or services since before the earlier of the registration date and the proprietor's first use (s 28(2)). Trading since 2014 beats 2019, unless use was interrupted. (4) Intended purpose: using the mark to show goods are accessories or spare parts is permitted (s 28(1)(c)) if honest. 'Compatible with' is fine; implying endorsement is not. Also check whether any target has its own registration covering its use (s 28(3)).",
+    "rubric": [
+      {
+        "point": "(1) Own-name defence, conditional on honest practices",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "(2) Descriptive/geographical-origin use, subject to honest practices",
+        "cites": [
+          "c3",
+          "c2"
+        ]
+      },
+      {
+        "point": "(3) Prior continuous use from before the earlier of registration and first use (s 28(2))",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "(4) Intended-purpose/accessories use; check for the target's own registration (s 28(3))",
+        "cites": [
+          "c6",
+          "c7"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "tma-act",
+        "locator": "s 28(1)(a)(i)",
+        "anchor": "the person's name or the name of the person's place of business"
+      },
+      {
+        "id": "c2",
+        "source": "tma-act",
+        "locator": "s 28(1)",
+        "anchor": "such use is in accordance with honest practices in industrial or commercial matters"
+      },
+      {
+        "id": "c3",
+        "source": "tma-act",
+        "locator": "s 28(1)(b)(i)",
+        "anchor": "value, geographical origin or other characteristic of goods or services"
+      },
+      {
+        "id": "c4",
+        "source": "tma-act",
+        "locator": "s 28(2)",
+        "anchor": "continuously used in the course of trade the unregistered trade mark"
+      },
+      {
+        "id": "c5",
+        "source": "tma-act",
+        "locator": "s 28(2)(a)",
+        "anchor": "(a) the date of registration of the registered trade mark; or"
+      },
+      {
+        "id": "c6",
+        "source": "tma-act",
+        "locator": "s 28(1)(c)",
+        "anchor": "to indicate the intended purpose of goods (in particular as accessories or spare parts)"
+      },
+      {
+        "id": "c7",
+        "source": "tma-act",
+        "locator": "s 28(3)",
+        "anchor": "is not infringed by the use of another registered trade mark in relation to goods"
+      }
+    ],
+    "time_sec": 210,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Clients want to sue everyone using the word; the s 28 defences decide which letters are worth sending."
+  },
+  {
+    "id": "ip-35",
+    "domain": "Intellectual property",
+    "topic": "Trade marks · clearing a blocking earlier mark: consent, honest concurrent use, expired registrations",
+    "category": "operative",
+    "format": "rule",
+    "practice_context": "Trade mark prosecution strategy",
+    "prompt": "A client's trade mark application is blocked by earlier conflicting marks. One earlier owner might sign a letter of consent; the client has used its own mark openly in Singapore for years; and another earlier registration expired last month. State the Trade Marks Act rules on: (a) consent; (b) honest concurrent use; (c) the expired earlier registration; and (d) the effect of an earlier owner not opposing.",
+    "model_answer": "(a) Consent: the Registrar may, in its discretion, register a mark where the proprietor of the earlier mark or earlier right consents (s 8(9)). It is discretionary, not automatic. (b) Honest concurrent use: if the applicant shows honest concurrent use in the course of trade in Singapore, the Registrar must not refuse on the earlier mark or right unless its proprietor objects in opposition proceedings (s 9(1)). It does not cure absolute grounds or bar a later invalidity application under s 23(3) (s 9(2)). (c) Expired registration: an expired earlier mark still counts until the last date on which it may be restored or renewed (s 8(11), (12)). The exception is where the Registrar is satisfied there was no bona fide use in the 2 years before that date, so gather non-use evidence. (d) Where the objection rests on a well-known earlier mark (s 8(4)) or an earlier right such as passing off (s 8(7)), the Registrar may register if its proprietor fails to oppose (s 8(10)).",
+    "rubric": [
+      {
+        "point": "Consent under s 8(9) is discretionary",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "Honest concurrent use: no refusal unless the earlier proprietor opposes; absolute grounds and invalidity unaffected",
+        "cites": [
+          "c2",
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "Expired earlier mark counts until the last restoration/renewal date unless no bona fide use in the prior 2 years",
+        "cites": [
+          "c5",
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "Failure to oppose on s 8(4) or s 8(7) grounds lets the Registrar register (s 8(10))",
+        "cites": [
+          "c8"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "tma-act",
+        "locator": "s 8(9)",
+        "anchor": "The Registrar may, in his or her discretion, register a trade mark where the proprietor"
+      },
+      {
+        "id": "c2",
+        "source": "tma-act",
+        "locator": "s 9(1)",
+        "anchor": "unless objection on that ground is raised in opposition proceedings by the proprietor"
+      },
+      {
+        "id": "c3",
+        "source": "tma-act",
+        "locator": "s 9(1)",
+        "anchor": "there has been honest concurrent use in the course of trade in Singapore"
+      },
+      {
+        "id": "c4",
+        "source": "tma-act",
+        "locator": "s 9(2)(b)",
+        "anchor": "the making of an application for a declaration of invalidity under section 23(3)"
+      },
+      {
+        "id": "c5",
+        "source": "tma-act",
+        "locator": "s 8(11)",
+        "anchor": "must continue to be taken into account in determining the registrability of the trade mark"
+      },
+      {
+        "id": "c6",
+        "source": "tma-act",
+        "locator": "s 8(11)",
+        "anchor": "no bona fide use of the firstmentioned trade mark during the 2 years immediately preceding"
+      },
+      {
+        "id": "c7",
+        "source": "tma-act",
+        "locator": "s 8(12)",
+        "anchor": "the last date specified in this Act or rules made under this Act"
+      },
+      {
+        "id": "c8",
+        "source": "tma-act",
+        "locator": "s 8(10)",
+        "anchor": "fails to give notice to the Registrar of opposition to the registration"
+      }
+    ],
+    "time_sec": 150,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Most prosecution fights are settled by consent or evidence of use, not by arguing similarity; the 2022 expired-mark rule changes the timing."
+  },
+  {
+    "id": "ip-36",
+    "domain": "Intellectual property",
+    "topic": "Trade marks · well-known marks against a local company name (business identifiers)",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Brand protection for foreign luxury clients",
+    "prompt": "Your client, a French leather-goods house, owns LUMIERE. The mark is not registered in Singapore, but the client advertises heavily to Singapore buyers and sells to them through its Paris stores and online. A Singapore company has incorporated as 'Lumiere Leather Pte Ltd' and sells cheap handbags under 'LUMIERE SG'. Its director says it started in 2018, before anyone here knew the brand. The client first learned of it three years ago. Identify the Trade Marks Act issues and the relief available.",
+    "model_answer": "Standing: an unregistered mark can be a 'well known trade mark' if its owner is a national of, or domiciled or established in, a Convention country, whether or not it has business or goodwill in Singapore (s 2(1); s 55(1)). Factors include sector recognition, promotion, and foreign registrations and enforcement (s 2(7)). Being well known to any relevant sector suffices (s 2(8)). Relief: an injunction against confusing use of 'LUMIERE SG' on similar goods (s 55(2)). The company name is a business identifier (s 2(1)). Its use can be restrained where it would indicate a connection with the client and damage the client's interests (s 55(4)(a)). The court may also order changes to records linking the business to that name (s 55(5)). Defences: no relief if use began before the mark became well known, unless in bad faith, where the user's knowledge is relevant (s 55(6), (8)). Acquiescence bars relief only after 5 continuous years of known use (s 55(7)), so three years does not bar relief.",
+    "rubric": [
+      {
+        "point": "Unregistered well-known mark: Convention-country owner, no Singapore business or goodwill needed",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "Well-known factors; recognition by a relevant sector suffices",
+        "cites": [
+          "c3",
+          "c11"
+        ]
+      },
+      {
+        "point": "s 55(2) injunction against the trade mark; s 55(4) against the company name as business identifier, with s 55(5) records order",
+        "cites": [
+          "c4",
+          "c5",
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "Pre-fame use defence unless bad faith; knowledge relevant",
+        "cites": [
+          "c8",
+          "c9"
+        ]
+      },
+      {
+        "point": "Five-year acquiescence bar not met",
+        "cites": [
+          "c10"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "tma-act",
+        "locator": "s 2(1) 'well known trade mark'",
+        "anchor": "whether or not that person carries on business, or has any goodwill, in Singapore"
+      },
+      {
+        "id": "c2",
+        "source": "tma-act",
+        "locator": "s 2(1) 'well known trade mark'",
+        "anchor": "has a real and effective industrial or commercial establishment in, a Convention country"
+      },
+      {
+        "id": "c3",
+        "source": "tma-act",
+        "locator": "s 2(8)",
+        "anchor": "the trade mark is deemed to be well known in Singapore"
+      },
+      {
+        "id": "c4",
+        "source": "tma-act",
+        "locator": "s 55(2)",
+        "anchor": "identical or similar goods or services, where the use is likely to cause confusion"
+      },
+      {
+        "id": "c5",
+        "source": "tma-act",
+        "locator": "s 2(1) 'business identifier'",
+        "anchor": "means any sign capable of being represented graphically which is used to identify any business"
+      },
+      {
+        "id": "c6",
+        "source": "tma-act",
+        "locator": "s 55(4)(a)",
+        "anchor": "a connection between the business in respect of which it is used and the proprietor"
+      },
+      {
+        "id": "c7",
+        "source": "tma-act",
+        "locator": "s 55(5)",
+        "anchor": "associates that business with that business identifier"
+      },
+      {
+        "id": "c8",
+        "source": "tma-act",
+        "locator": "s 55(6)",
+        "anchor": "began before the proprietor's trade mark became well known in Singapore, unless"
+      },
+      {
+        "id": "c9",
+        "source": "tma-act",
+        "locator": "s 55(8)",
+        "anchor": "knowledge of, or reason to know of, the proprietor's trade mark"
+      },
+      {
+        "id": "c10",
+        "source": "tma-act",
+        "locator": "s 55(7)",
+        "anchor": "acquiesced for a continuous period of 5 years in the use of the trade mark"
+      },
+      {
+        "id": "c11",
+        "source": "tma-act",
+        "locator": "s 2(7)(d)",
+        "anchor": "any successful enforcement of any right in the trade mark in any country or territory"
+      }
+    ],
+    "time_sec": 240,
+    "difficulty": 3,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Foreign brands often find a local company squatting on their name; s 55(4) reaches the company name itself, not just the goods."
+  },
+  {
+    "id": "ip-37",
+    "domain": "Intellectual property",
+    "topic": "Trade marks · exhaustion, altered goods and innocent label printers",
+    "category": "operative",
+    "format": "distinguish",
+    "practice_context": "Grey-market and enforcement triage",
+    "prompt": "Your client is the Singapore registered proprietor of ORCHIDEA for skincare. Which ONE of these acts most likely infringes its registration?",
+    "options": [
+      "A retailer imports and resells genuine ORCHIDEA creams that the client's Japanese affiliate put on the market in Japan with the client's consent.",
+      "A trader buys expired ORCHIDEA creams, relabels them with new expiry dates and resells them under the mark, in a way the court finds has unfairly diluted the mark's distinctive character.",
+      "A label printer, with no reason to believe the client had not consented, prints ORCHIDEA labels ordered by a counterfeiter.",
+      "A news website shows the ORCHIDEA mark in an article reporting a product recall."
+    ],
+    "answer_index": 1,
+    "model_answer": "B. Exhaustion covers goods put on the market in Singapore or abroad by the proprietor or with its express or implied consent (s 29(1)). It is lost where the goods' condition has been changed or impaired after marketing and the use has caused unfair dilution of the mark's distinctive character (s 29(2)). Both limbs are met on B's facts, so s 27 infringement stands. A is exhausted: the goods were put on the market outside Singapore with the proprietor's consent (s 29(1)). C: a person who applies a sign to labelling or packaging material is deemed not to use it if, at the time, it does not know or have reason to believe the proprietor did not consent (s 27(5)). The printer is protected; the counterfeiter is not. D: use for news reporting or news commentary does not infringe (s 28(4)(c)).",
+    "rubric": [
+      {
+        "point": "Identifies B: s 29(2) needs both changed/impaired condition and unfair dilution",
+        "cites": [
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "A: international exhaustion with the proprietor's consent (s 29(1))",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "C: innocent applier of the sign to labelling material is deemed not to use it (s 27(5))",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "D: news reporting use does not infringe (s 28(4)(c))",
+        "cites": [
+          "c6"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "tma-act",
+        "locator": "s 29(1)",
+        "anchor": "put on the market, whether in Singapore or outside Singapore, under that trade mark"
+      },
+      {
+        "id": "c2",
+        "source": "tma-act",
+        "locator": "s 29(2)(a)",
+        "anchor": "the condition of the goods has been changed or impaired"
+      },
+      {
+        "id": "c3",
+        "source": "tma-act",
+        "locator": "s 29(2)(b)",
+        "anchor": "caused dilution in an unfair manner of the distinctive character of the registered trade mark"
+      },
+      {
+        "id": "c4",
+        "source": "tma-act",
+        "locator": "s 27(5)",
+        "anchor": "deemed not to use the sign if, at the time of such application"
+      },
+      {
+        "id": "c5",
+        "source": "tma-act",
+        "locator": "s 27(5)(a)",
+        "anchor": "any material used or intended to be used for labelling or packaging goods"
+      },
+      {
+        "id": "c6",
+        "source": "tma-act",
+        "locator": "s 28(4)(c)",
+        "anchor": "is for the purpose of news reporting or news commentary"
+      }
+    ],
+    "time_sec": 90,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Grey goods are usually lawful; only tampered goods, and not innocent suppliers, give the brand-owner a claim."
+  },
+  {
+    "id": "ip-38",
+    "domain": "Intellectual property",
+    "topic": "Trade marks · taking security over a trade mark portfolio",
+    "category": "hypothetical",
+    "format": "clause-clinic",
+    "practice_context": "Acquisition / IP-backed financing (lender side)",
+    "prompt": "Your client, a bank, is lending to a Singapore F&B group whose main asset is its portfolio of registered trade marks. The borrower's counsel has proposed the security clause below. Review it from the bank's side under the Trade Marks Act.",
+    "clause": "14.1 The Borrower charges by way of first fixed charge all its registered trade marks in favour of the Lender. 14.2 The Lender may, at its discretion, record this charge with the Registry of Trade Marks at any time before enforcement. 14.3 The Borrower may grant licences of the trade marks in the ordinary course of business without the Lender's consent, whether or not recorded.",
+    "model_answer": "14.1: a registered mark may be charged like other personal property (s 38(6)). If the bank instead takes an assignment by way of security, the writing and signature requirement applies (s 38(3), (5)), so the instrument must be signed or sealed by the borrower. 14.2: recording is not a validity formality, but delay is dangerous. A security interest is a registrable transaction (s 39(2)(c)). Until an application to register it is made, it is ineffective against a person who acquires a conflicting interest in ignorance of it (s 39(3)). Require registration immediately on signing. 14.3: licences are the bank's biggest leak. A licence binds every successor in title to the grantor's interest, except a good-faith purchaser for value without notice (s 42(5)). Everyone is deemed to have notice of a recorded licence (s 42(6)). On enforcement, a buyer may take the marks subject to them, depressing their value. Require the bank's consent to exclusive or long-term licences, and a right to terminate licences on enforcement.",
+    "rubric": [
+      {
+        "point": "Marks may be charged; assignment by way of security needs signed writing (s 38)",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Security interests are registrable; unregistered security is ineffective against a later acquirer in ignorance (s 39(3)), so register at once",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Licences bind successors except bona fide purchasers without notice; recorded licences give deemed notice",
+        "cites": [
+          "c6",
+          "c7",
+          "c8"
+        ]
+      },
+      {
+        "point": "Redlines: immediate recording; lender consent to licences; termination on enforcement",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "tma-act",
+        "locator": "s 38(6)",
+        "anchor": "the subject of a charge in the same way as other personal or movable property"
+      },
+      {
+        "id": "c2",
+        "source": "tma-act",
+        "locator": "s 38(3)",
+        "anchor": "not effective unless it is in writing signed by or on behalf of the assignor"
+      },
+      {
+        "id": "c3",
+        "source": "tma-act",
+        "locator": "s 38(5)",
+        "anchor": "apply to assignment by way of security as they apply to any other assignment"
+      },
+      {
+        "id": "c4",
+        "source": "tma-act",
+        "locator": "s 39(2)(c)",
+        "anchor": "the granting of any security interest (whether fixed or floating) over a registered trade mark"
+      },
+      {
+        "id": "c5",
+        "source": "tma-act",
+        "locator": "s 39(3)",
+        "anchor": "acquiring a conflicting interest in or under the registered trade mark in ignorance"
+      },
+      {
+        "id": "c6",
+        "source": "tma-act",
+        "locator": "s 42(5)",
+        "anchor": "a licence to use a registered trade mark is binding on every successor in title"
+      },
+      {
+        "id": "c7",
+        "source": "tma-act",
+        "locator": "s 42(5)(a)",
+        "anchor": "in good faith and without any notice (actual or constructive) of the licence"
+      },
+      {
+        "id": "c8",
+        "source": "tma-act",
+        "locator": "s 42(6)",
+        "anchor": "Every person is deemed to have notice of a licence if the prescribed particulars"
+      }
+    ],
+    "time_sec": 240,
+    "difficulty": 3,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "In IP-backed lending, the collateral's value turns on registering the charge early and controlling licences granted before enforcement."
+  },
+  {
+    "id": "ip-39",
+    "domain": "Intellectual property",
+    "topic": "Trade marks · counterfeit remedies: election, destruction and the exclusive licensee",
+    "category": "hypothetical",
+    "format": "explain-it",
+    "practice_context": "Anti-counterfeiting litigation strategy",
+    "prompt": "The general counsel of a sportswear brand has won summary judgment against an importer of counterfeit trainers bearing its registered mark. The brand's exclusive Singapore licensee also lost sales. She asks: 'Which money remedy should we choose, what decides the amount, what happens to the seized stock, and does our licensee need to be in the case?' Explain in terms she can act on.",
+    "model_answer": "Money: where infringement involves a counterfeit mark, the brand may elect (s 31(5)). The options are (a) damages plus any account of profits not already counted, (b) an account of profits, or (c) statutory damages. These are capped at $100,000 per type of goods or service, and $1 million in aggregate unless actual loss above $1 million is proved. Choose statutory damages where loss is hard to prove. The court weighs flagrancy, loss, the defendant's benefit and the need to deter (s 31(6)). Stock: if the claimant applies, the court is to order counterfeit goods delivered up for destruction, absent exceptional circumstances (s 32(3)). Ask for it expressly. Licensee: if the exclusive licence gives it an assignee's rights and remedies, it can sue in its own name (s 45(1), (2)). Neither party need join the other unless the court orders (s 45(5)). The court takes account of the licence terms and any pecuniary remedy already awarded to either, and may apportion (s 45(7)). Coordinate the two claims.",
+    "rubric": [
+      {
+        "point": "Counterfeit cases: election among damages+account, account, or statutory damages with $100k/$1m caps",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Statutory damages factors include flagrancy and deterrence",
+        "cites": [
+          "c4"
+        ]
+      },
+      {
+        "point": "Counterfeits delivered up for destruction on application absent exceptional circumstances",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "Exclusive licensee with assignee's rights sues in own name; no joinder needed unless ordered",
+        "cites": [
+          "c7",
+          "c8",
+          "c9"
+        ]
+      },
+      {
+        "point": "Court accounts for licence terms and prior awards and may apportion (s 45(7))",
+        "cites": [
+          "c10"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "tma-act",
+        "locator": "s 31(5)",
+        "anchor": "the claimant is entitled, at the claimant's election, to"
+      },
+      {
+        "id": "c2",
+        "source": "tma-act",
+        "locator": "s 31(5)(c)(i)",
+        "anchor": "not exceeding $100,000 for each type of goods or service in relation to which"
+      },
+      {
+        "id": "c3",
+        "source": "tma-act",
+        "locator": "s 31(5)(c)(ii)",
+        "anchor": "not exceeding in the aggregate $1 million, unless the claimant proves"
+      },
+      {
+        "id": "c4",
+        "source": "tma-act",
+        "locator": "s 31(6)(d)",
+        "anchor": "the need to deter other similar instances of infringement; and"
+      },
+      {
+        "id": "c5",
+        "source": "tma-act",
+        "locator": "s 32(3)",
+        "anchor": "the Court is to order that the counterfeit goods be delivered up"
+      },
+      {
+        "id": "c6",
+        "source": "tma-act",
+        "locator": "s 32(3)(b)",
+        "anchor": "there are no exceptional circumstances which justify the refusal of such an order"
+      },
+      {
+        "id": "c7",
+        "source": "tma-act",
+        "locator": "s 45(1)",
+        "anchor": "same rights and remedies in respect of matters occurring after the grant"
+      },
+      {
+        "id": "c8",
+        "source": "tma-act",
+        "locator": "s 45(2)",
+        "anchor": "against any person other than the proprietor, in the licensee's own name"
+      },
+      {
+        "id": "c9",
+        "source": "tma-act",
+        "locator": "s 45(5)(a)",
+        "anchor": "join the other as a claimant; or"
+      },
+      {
+        "id": "c10",
+        "source": "tma-act",
+        "locator": "s 45(7)(a)(ii)",
+        "anchor": "any pecuniary remedy already awarded or available to either of them"
+      }
+    ],
+    "time_sec": 180,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "The remedy election and the licensee's parallel claim are decided at judgment; getting either wrong leaves money on the table."
+  },
+  {
+    "id": "ip-40",
+    "domain": "Intellectual property",
+    "topic": "Patents · novelty and the 12-month grace period for pre-filing disclosures",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Start-up patent filing strategy",
+    "prompt": "A Singapore medtech founder will file a patent application for a new wound sensor on 1 October 2026. Before that: (1) on 15 August 2025 she demonstrated a working prototype at a public investor day; (2) on 10 March 2026 she presented a paper on it at a meeting of an engineering society; (3) in May 2026 a former contractor, who received the design under an NDA, posted it online; (4) in June 2026 she showed it at a regional medtech trade fair. Which disclosures threaten novelty? Identify the Patents Act issues.",
+    "model_answer": "An invention is new only if not in the state of the art: matter made available to the public, in Singapore or elsewhere, before the priority date (s 14(1), (2)). Section 14(4) disregards listed disclosures only within the 12 months immediately before filing, so the window opens on 1 October 2025. (1) The August 2025 demo was her own disclosure (s 14(4)(e)) but is outside the window. It is prior art unless it did not reveal the invention. (2) The paper counts if the society's main object is promoting learning or science (s 14(4)(d), (5)). (3) The contractor's leak is a breach of confidence (s 14(4)(b)). (4) The trade fair falls under s 14(4)(c) only if it is an official or officially recognised international exhibition (s 2(1)). If not, it is still her own disclosure, covered by s 14(4)(e). Disclosures (2) to (4) fall inside the window and are disregarded. Relying on them needs written evidence in prescribed form (s 14(8)).",
+    "rubric": [
+      {
+        "point": "State of the art: anything made public anywhere before the priority date",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "Grace period only for disclosures within 12 months before filing; the August 2025 demo is outside it",
+        "cites": [
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Learned-society paper and breach of confidence are disregarded",
+        "cites": [
+          "c4",
+          "c5",
+          "c8"
+        ]
+      },
+      {
+        "point": "Trade fair: s 14(4)(c) only for an official/officially recognised international exhibition; otherwise s 14(4)(e)",
+        "cites": [
+          "c6",
+          "c9",
+          "c3"
+        ]
+      },
+      {
+        "point": "Reliance requires written evidence (s 14(8))",
+        "cites": [
+          "c7"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pa-act",
+        "locator": "s 14(2)",
+        "anchor": "made available to the public (whether in Singapore or elsewhere) by written or oral description"
+      },
+      {
+        "id": "c2",
+        "source": "pa-act",
+        "locator": "s 14(4)",
+        "anchor": "12 months immediately preceding the date of filing the application for the patent"
+      },
+      {
+        "id": "c3",
+        "source": "pa-act",
+        "locator": "s 14(4)(e)",
+        "anchor": "the disclosure was made to the public by the inventor"
+      },
+      {
+        "id": "c4",
+        "source": "pa-act",
+        "locator": "s 14(4)(d)",
+        "anchor": "describing the invention in a paper read by the inventor or another person"
+      },
+      {
+        "id": "c5",
+        "source": "pa-act",
+        "locator": "s 14(4)(b)",
+        "anchor": "the disclosure was made in breach of confidence by any person who obtained the matter"
+      },
+      {
+        "id": "c6",
+        "source": "pa-act",
+        "locator": "s 14(4)(c)",
+        "anchor": "the inventor displaying the invention at an international exhibition"
+      },
+      {
+        "id": "c7",
+        "source": "pa-act",
+        "locator": "s 14(8)",
+        "anchor": "the applicant must file written evidence complying with the prescribed requirements"
+      },
+      {
+        "id": "c8",
+        "source": "pa-act",
+        "locator": "s 14(5)",
+        "anchor": "whose main object is the promotion of any branch of learning or science"
+      },
+      {
+        "id": "c9",
+        "source": "pa-act",
+        "locator": "s 2(1) 'international exhibition'",
+        "anchor": "an official or officially recognised international exhibition falling within the terms"
+      }
+    ],
+    "confusable_with": "ip-41",
+    "time_sec": 210,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Founders pitch before they file; the 12-month window only rescues disclosures that fall inside it."
+  },
+  {
+    "id": "ip-41",
+    "domain": "Intellectual property",
+    "topic": "Patents · what counts as prior art for novelty and inventive step",
+    "category": "operative",
+    "format": "distinguish",
+    "practice_context": "Freedom-to-operate and validity opinions",
+    "prompt": "You are assessing the validity of a client's Singapore patent. Which ONE statement about the Patents Act is correct?",
+    "options": [
+      "A patent application with an earlier priority date, published only after your client's priority date, can destroy novelty but is ignored for inventive step.",
+      "An oral presentation of the invention in Germany before the priority date is not prior art, because it took place outside Singapore.",
+      "A known compound can never be patented again, even for a new use in a method of medical treatment.",
+      "A new surgical method of treating the human body is patentable if it is new and inventive."
+    ],
+    "answer_index": 0,
+    "model_answer": "A. For novelty, the state of the art also includes matter in another patent application published on or after the invention's priority date. The matter must have been in that application both as filed and as published, with an earlier priority date (s 14(3)). Inventive step is judged only against matter in the state of the art by virtue of s 14(2), without regard to s 14(3) (s 15). So the unpublished earlier application can defeat novelty but not inventive step. B is wrong: the state of the art includes matter made available to the public in Singapore or elsewhere, including by oral description (s 14(2)). C is wrong: a known substance or composition for use in a method of treatment or diagnosis can still be new if that use is not part of the state of the art (s 14(10)). D is wrong: a method of treatment of the human or animal body by surgery or therapy is not taken to be capable of industrial application (s 16(2)).",
+    "rubric": [
+      {
+        "point": "Identifies A: s 14(3) earlier-priority, later-published applications count for novelty only",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "B: prior art includes oral disclosure anywhere in the world",
+        "cites": [
+          "c4"
+        ]
+      },
+      {
+        "point": "C: new medical use of a known substance can be new (s 14(10))",
+        "cites": [
+          "c5"
+        ]
+      },
+      {
+        "point": "D: methods of treatment by surgery or therapy lack industrial application (s 16(2))",
+        "cites": [
+          "c6"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pa-act",
+        "locator": "s 14(3)",
+        "anchor": "an application for another patent which was published on or after the priority date"
+      },
+      {
+        "id": "c2",
+        "source": "pa-act",
+        "locator": "s 14(3)(b)",
+        "anchor": "the priority date of that matter is earlier than that of the invention"
+      },
+      {
+        "id": "c3",
+        "source": "pa-act",
+        "locator": "s 15",
+        "anchor": "by virtue only of section 14(2) and without having regard to section 14(3)"
+      },
+      {
+        "id": "c4",
+        "source": "pa-act",
+        "locator": "s 14(2)",
+        "anchor": "made available to the public (whether in Singapore or elsewhere) by written or oral description"
+      },
+      {
+        "id": "c5",
+        "source": "pa-act",
+        "locator": "s 14(10)",
+        "anchor": "use of the substance or composition in any such method does not form part"
+      },
+      {
+        "id": "c6",
+        "source": "pa-act",
+        "locator": "s 16(2)",
+        "anchor": "is not taken to be capable of industrial application"
+      }
+    ],
+    "confusable_with": "ip-40",
+    "time_sec": 90,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Validity opinions often mishandle secret prior applications, which knock out novelty but cannot be used for obviousness."
+  },
+  {
+    "id": "ip-42",
+    "domain": "Intellectual property",
+    "topic": "Patents · filing abroad first: the Singapore resident restriction and security directions",
+    "category": "operative",
+    "format": "rule",
+    "practice_context": "Start-up and R&D patent filing strategy",
+    "prompt": "A Singapore-based robotics start-up, whose inventors include an engineer here on an Employment Pass, wants to file its first patent application directly with the US Patent and Trademark Office, then a PCT application, to save costs. State the Patents Act rules on filing abroad: when written authority is needed, who is caught, what counts as an application, and the consequences of breach.",
+    "model_answer": "No person resident in Singapore may file, or cause to be filed, a patent application outside Singapore without the Registrar's written authority (s 34(1)). The exception needs both conditions: a Singapore application for the same invention was filed at least 2 months earlier, and no s 33 directions were given or all have been revoked. Section 33 directions restrict publishing information prejudicial to Singapore's defence or public safety (s 33(1), (2)). 'Resident' includes a person residing here on a valid pass issued under the Immigration Act 1959 (s 34(4)(c)), so the engineer is caught. 'Application' includes applications for other protection, and applications under foreign law or a treaty (s 34(4)(a), (b)). Both filings count. The rule does not apply where the invention was first filed abroad by a person resident outside Singapore (s 34(2)). Breach is an offence: a fine of up to $5,000, imprisonment of up to 2 years, or both (s 34(3)). So file here first and wait 2 months, or get written authority.",
+    "rubric": [
+      {
+        "point": "Written authority needed unless SG filing at least 2 months earlier and no s 33 directions",
+        "cites": [
+          "c1",
+          "c2",
+          "c3",
+          "c8"
+        ]
+      },
+      {
+        "point": "Pass holders residing in Singapore are 'resident'",
+        "cites": [
+          "c4"
+        ]
+      },
+      {
+        "point": "Foreign and treaty (PCT) applications count; exception for first filing abroad by a non-resident",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "Offence: fine up to $5,000 and/or 2 years' imprisonment",
+        "cites": [
+          "c7"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pa-act",
+        "locator": "s 34(1)",
+        "anchor": "no person resident in Singapore may, without written authority granted by the Registrar, file"
+      },
+      {
+        "id": "c2",
+        "source": "pa-act",
+        "locator": "s 34(1)(a)",
+        "anchor": "filed in the Registry at least 2 months before the application outside Singapore"
+      },
+      {
+        "id": "c3",
+        "source": "pa-act",
+        "locator": "s 34(1)(b)",
+        "anchor": "no directions have been given under section 33 in relation to the application in Singapore"
+      },
+      {
+        "id": "c4",
+        "source": "pa-act",
+        "locator": "s 34(4)(c)",
+        "anchor": "residing in Singapore by virtue of a valid pass lawfully issued to the person"
+      },
+      {
+        "id": "c5",
+        "source": "pa-act",
+        "locator": "s 34(4)(b)",
+        "anchor": "under the law of any country other than Singapore or under any treaty"
+      },
+      {
+        "id": "c6",
+        "source": "pa-act",
+        "locator": "s 34(2)",
+        "anchor": "first been filed in a country outside Singapore by a person resident outside Singapore"
+      },
+      {
+        "id": "c7",
+        "source": "pa-act",
+        "locator": "s 34(3)",
+        "anchor": "a fine not exceeding $5,000 or to imprisonment for a term not exceeding 2 years"
+      },
+      {
+        "id": "c8",
+        "source": "pa-act",
+        "locator": "s 33(1)",
+        "anchor": "might be prejudicial to the defence of Singapore"
+      }
+    ],
+    "time_sec": 120,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "US-first filings by Singapore teams are common and, without a local filing or written authority, are an offence."
+  },
+  {
+    "id": "ip-43",
+    "domain": "Intellectual property",
+    "topic": "Patents · employee invention clause and inventor rights",
+    "category": "hypothetical",
+    "format": "clause-clinic",
+    "practice_context": "Employment contracts for R&D staff",
+    "prompt": "Your client, a Singapore semiconductor-design company, has R&D engineers in Singapore and a team mainly employed at its Vietnam branch. Its template employment contract contains the clause below. The CTO asks whether it works under the Singapore Patents Act. Review it.",
+    "clause": "7.1 Any invention made by the Employee during the employment, whether or not in working hours or connected with the Company's business, shall belong to the Company. 7.2 The Employee waives any right to be named as inventor in any patent application or patent.",
+    "model_answer": "Default: an employee invention belongs to the employer if made in the course of normal or specifically assigned duties from which an invention might reasonably be expected to result. It also does so if made in the course of duties carrying a special obligation to further the employer's undertaking (s 49(1)). Any other invention belongs to the employee (s 49(2)). 7.1: the Act does not preclude the operation of an agreement on the right to an invention (s 50(4)). An enforceable term of an agreement entered into before the invention also founds the employer's entitlement to the patent (s 19(2)(b)). The clause can therefore reach beyond s 49. Vietnam team: the employee-invention Part does not apply unless the employee was mainly employed in Singapore or, failing that, attached to a Singapore place of business (s 50(1)). Use a local-law clause. 7.2: inventors have a statutory right to be mentioned in the patent (s 24(1)). The applicant must also file a statement identifying them (s 24(2)). Delete the waiver.",
+    "rubric": [
+      {
+        "point": "States the s 49 default allocation",
+        "cites": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "point": "Agreements on the right to an invention operate (s 50(4)); pre-invention terms found entitlement (s 19(2)(b))",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Vietnam team: Part does not apply unless mainly employed in, or attached to, Singapore",
+        "cites": [
+          "c6",
+          "c7"
+        ]
+      },
+      {
+        "point": "7.2 conflicts with the inventor's statutory right to be mentioned and the inventor statement",
+        "cites": [
+          "c8",
+          "c9"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pa-act",
+        "locator": "s 49(1)(a)",
+        "anchor": "might reasonably be expected to result from the carrying out of the employee's duties"
+      },
+      {
+        "id": "c2",
+        "source": "pa-act",
+        "locator": "s 49(1)(b)",
+        "anchor": "the employee had a special obligation to further the interests of the employer's undertaking"
+      },
+      {
+        "id": "c3",
+        "source": "pa-act",
+        "locator": "s 49(2)",
+        "anchor": "is taken for those purposes to belong to the employee"
+      },
+      {
+        "id": "c4",
+        "source": "pa-act",
+        "locator": "s 50(4)",
+        "anchor": "operation of an agreement or a contract in relation to the right to an invention"
+      },
+      {
+        "id": "c5",
+        "source": "pa-act",
+        "locator": "s 19(2)(b)",
+        "anchor": "enforceable term of any agreement entered into with the inventor before the making"
+      },
+      {
+        "id": "c6",
+        "source": "pa-act",
+        "locator": "s 50(1)(a)",
+        "anchor": "the employee was mainly employed in Singapore"
+      },
+      {
+        "id": "c7",
+        "source": "pa-act",
+        "locator": "s 50(1)(b)",
+        "anchor": "had a place of business in Singapore to which the employee was attached"
+      },
+      {
+        "id": "c8",
+        "source": "pa-act",
+        "locator": "s 24(1)",
+        "anchor": "have a right to be mentioned as such in any patent granted for the invention"
+      },
+      {
+        "id": "c9",
+        "source": "pa-act",
+        "locator": "s 24(2)(a)",
+        "anchor": "identifying the person or persons whom the applicant believes to be the inventor or inventors"
+      }
+    ],
+    "time_sec": 210,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "Group employment templates are copied across countries; the Singapore default rules only reach staff based here."
+  },
+  {
+    "id": "ip-44",
+    "domain": "Intellectual property",
+    "topic": "Patents · prior-user rights and the experimental-use exception",
+    "category": "hypothetical",
+    "format": "issue-spot",
+    "practice_context": "Responding to a competitor's newly granted patent",
+    "prompt": "A competitor has just been granted a Singapore patent for a coating process, with a priority date in March 2024. Your client, a Singapore manufacturer, has used the same process at its Jurong plant since 2022. In January 2024 it also bought equipment to run the process at a second plant, which opens next month. It wants to: (1) keep both plants running; (2) license the process to its joint-venture partner; (3) sell the coating business; (4) keep testing improvements to the process in its lab. Identify the Patents Act issues.",
+    "model_answer": "(1) A person who, in Singapore before the priority date, did in good faith an act that would infringe, or made in good faith effective and serious preparations to do it, may continue or do that act despite the grant (s 71(1)). The Jurong use since 2022 qualifies. The second plant turns on whether buying equipment in January 2024 amounted to effective and serious preparations, so gather dated evidence. (2) The right does not extend to granting a licence to another person (s 71(2)), so no licence to the JV partner. (3) If the use or preparations were in the course of a business, the right may be assigned to whoever acquires that part of the business (s 71(3)(b)). Sell the coating business as a unit. Customers may deal with products made under the right as if disposed of by the registered proprietor (s 71(4)). (4) Acts done for experimental purposes relating to the subject matter of the invention do not infringe (s 66(2)(b)). Keep lab work experimental.",
+    "rubric": [
+      {
+        "point": "Prior-user right for good-faith acts or effective and serious preparations before the priority date",
+        "cites": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "point": "No right to license others (s 71(2))",
+        "cites": [
+          "c3"
+        ]
+      },
+      {
+        "point": "Right passes only with the relevant part of the business; customers protected",
+        "cites": [
+          "c4",
+          "c5"
+        ]
+      },
+      {
+        "point": "Experimental-use exception for lab improvements (s 66(2)(b))",
+        "cites": [
+          "c6"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pa-act",
+        "locator": "s 71(1)(a)",
+        "anchor": "in good faith an act which would constitute an infringement of the patent"
+      },
+      {
+        "id": "c2",
+        "source": "pa-act",
+        "locator": "s 71(1)(b)",
+        "anchor": "makes in good faith effective and serious preparations to do such an act"
+      },
+      {
+        "id": "c3",
+        "source": "pa-act",
+        "locator": "s 71(2)",
+        "anchor": "does not extend to granting a licence to another person to do the act"
+      },
+      {
+        "id": "c4",
+        "source": "pa-act",
+        "locator": "s 71(3)(b)",
+        "anchor": "acquires that part of the business in the course of which the act was done"
+      },
+      {
+        "id": "c5",
+        "source": "pa-act",
+        "locator": "s 71(4)",
+        "anchor": "as if it had been disposed of by the registered proprietor of the patent"
+      },
+      {
+        "id": "c6",
+        "source": "pa-act",
+        "locator": "s 66(2)(b)",
+        "anchor": "it is done for experimental purposes relating to the subject matter of the invention"
+      }
+    ],
+    "time_sec": 210,
+    "difficulty": 2,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "A prior-user right is valuable but personal; licensing it or selling it apart from the business destroys it."
+  },
+  {
+    "id": "ip-45",
+    "domain": "Intellectual property",
+    "topic": "Patents · completing a patent portfolio acquisition: form, priority, registration and past infringements",
+    "category": "operative",
+    "format": "framework",
+    "practice_context": "IP asset acquisitions / distressed sales",
+    "prompt": "Your client is buying a portfolio of Singapore patents and pending applications from a distressed seller, which is also negotiating a loan with a bank. Your client also wants to sue an existing infringer. Set out, step by step, how under the Patents Act to make the transfer effective, protect priority against competing claims, preserve damages for infringement, and carry across claims for past infringement.",
+    "model_answer": "Step 1, form: an assignment or mortgage of a patent or application is void unless in writing and signed by or on behalf of the assignor, or sealed by a company (s 41(6)). Take a signed present assignment, not an agreement to assign. Step 2, priority: a later assignee or chargee who did not know of an earlier transaction takes priority if that earlier transaction was unregistered at the time (s 43(1)). Registration of an application to register counts as registration (s 43(4)). Apply to register at completion, before the seller can grant the bank security. Step 3, damages: a new proprietor or exclusive licensee cannot recover damages or an account for infringement before registration (s 75). The exceptions are registration within 6 months of the transaction, or showing registration was not practicable and was done as soon as practicable. Step 4, past claims: an assignment may confer the assignor's right to sue for previous infringements (s 41(7)). Draft this expressly so the client can pursue the existing infringer.",
+    "rubric": [
+      {
+        "point": "Assignment void unless in signed writing or under seal (s 41(6))",
+        "cites": [
+          "c1"
+        ]
+      },
+      {
+        "point": "s 43 priority: unregistered earlier transaction loses to a later party without knowledge; application to register counts",
+        "cites": [
+          "c2",
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "point": "s 75: no damages or account for pre-registration infringement unless registered within 6 months or as soon as practicable",
+        "cites": [
+          "c5",
+          "c6"
+        ]
+      },
+      {
+        "point": "Express conferral of the right to sue for past infringement (s 41(7))",
+        "cites": [
+          "c7"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "c1",
+        "source": "pa-act",
+        "locator": "s 41(6)",
+        "anchor": "unless it is in writing and is signed by or on behalf of the assignor"
+      },
+      {
+        "id": "c2",
+        "source": "pa-act",
+        "locator": "s 43(1)(c)",
+        "anchor": "claiming under the later transaction, instrument or event did not know of the earlier"
+      },
+      {
+        "id": "c3",
+        "source": "pa-act",
+        "locator": "s 43(1)(a)",
+        "anchor": "the earlier transaction, instrument or event was not registered"
+      },
+      {
+        "id": "c4",
+        "source": "pa-act",
+        "locator": "s 43(4)",
+        "anchor": "registration of the application is treated as registration of the transaction, instrument or event"
+      },
+      {
+        "id": "c5",
+        "source": "pa-act",
+        "locator": "s 75(a)",
+        "anchor": "registered within the period of 6 months beginning with its date"
+      },
+      {
+        "id": "c6",
+        "source": "pa-act",
+        "locator": "s 75(b)",
+        "anchor": "not practicable to register the transaction, instrument or event before the end of that period"
+      },
+      {
+        "id": "c7",
+        "source": "pa-act",
+        "locator": "s 41(7)",
+        "anchor": "to bring proceedings by virtue of section 67 or 76 for a previous infringement"
+      }
+    ],
+    "time_sec": 180,
+    "difficulty": 3,
+    "currency": {
+      "status": "current",
+      "note": ""
+    },
+    "why_it_matters": "In distressed IP sales the buyer's title and damages claim are lost by slow registration or a missing past-infringement clause."
+  }
+]

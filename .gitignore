@@ -1,0 +1,13 @@
+.private/
+.env*
+node_modules/
+.DS_Store
+.build/
+DerivedData/
+LexDaily.xcodeproj/
+*.xcuserstate
+xcuserdata/
+Config/Local.xcconfig
+Config/Secrets.xcconfig
+.swiftpm/
+Packages/LexCore/.build/

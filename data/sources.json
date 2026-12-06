@@ -1,0 +1,111 @@
+{
+  "pdpa-act": {
+    "title": "Personal Data Protection Act 2012 (SSO, current as at 24 Sep 2026)",
+    "short": "PDPA",
+    "type": "statute",
+    "jurisdiction": "SG",
+    "as_at": "2026-09-24",
+    "format": "text",
+    "paths": [
+      ".private/sources/pdpa/pdpa_whole.txt"
+    ],
+    "locator_style": "s 26D(1)"
+  },
+  "pdpa-regs": {
+    "title": "Personal Data Protection Regulations 2021 (current as at 24 Sep 2026)",
+    "short": "PDP Regs 2021",
+    "type": "statute",
+    "jurisdiction": "SG",
+    "as_at": "2026-09-24",
+    "format": "text",
+    "paths": [
+      ".private/sources/pdpa/regulations_current.txt"
+    ],
+    "locator_style": "reg 10(1)"
+  },
+  "pdpa-dbr": {
+    "title": "PDP (Notification of Data Breaches) Regulations 2021 (current as at 24 Sep 2026)",
+    "short": "Breach Regs 2021",
+    "type": "statute",
+    "jurisdiction": "SG",
+    "as_at": "2026-09-24",
+    "format": "text",
+    "paths": [
+      ".private/sources/pdpa/breach_regulations_current.txt"
+    ],
+    "locator_style": "reg 3(1)"
+  },
+  "pdpc-kc": {
+    "title": "PDPC Advisory Guidelines on Key Concepts in the PDPA (revised 29 Apr 2026)",
+    "short": "PDPC Key Concepts",
+    "type": "guidance",
+    "jurisdiction": "SG",
+    "as_at": "2026-04-29",
+    "format": "text",
+    "paths": [
+      ".private/sources/pdpa/key_concepts_2026.txt",
+      ".private/sources/pdpa/key_concepts_pincites_ocr.txt"
+    ],
+    "locator_style": "para 12.5"
+  },
+  "pdpc-st": {
+    "title": "PDPC Advisory Guidelines on the PDPA for Selected Topics (revised 23 May 2024)",
+    "short": "PDPC Selected Topics",
+    "type": "guidance",
+    "jurisdiction": "SG",
+    "as_at": "2024-05-23",
+    "format": "text",
+    "paths": [
+      ".private/sources/pdpa/selected_topics_2024.txt"
+    ],
+    "locator_style": "para 3.2"
+  },
+  "eta-act": {
+    "title": "Electronic Transactions Act 2010 (SSO, current as at 27 Sep 2026)",
+    "short": "ETA",
+    "type": "statute",
+    "jurisdiction": "SG",
+    "as_at": "2026-09-27",
+    "format": "text",
+    "paths": [
+      ".private/sources/eta/eta_whole.txt"
+    ],
+    "locator_style": "s 13(2)"
+  },
+  "ca-2021": {
+    "title": "Copyright Act 2021 (SSO, current as at 27 Sep 2026)",
+    "short": "CA 2021",
+    "type": "statute",
+    "jurisdiction": "SG",
+    "as_at": "2026-09-27",
+    "format": "text",
+    "paths": [
+      ".private/sources/ip/copyright_act_2021.txt"
+    ],
+    "locator_style": "s 244(2)"
+  },
+  "tma-act": {
+    "title": "Trade Marks Act 1998 (SSO, current as at 27 Sep 2026)",
+    "short": "TMA",
+    "type": "statute",
+    "jurisdiction": "SG",
+    "as_at": "2026-09-27",
+    "format": "text",
+    "paths": [
+      ".private/sources/ip/trade_marks_act.txt"
+    ],
+    "locator_style": "s 27(2)(b)"
+  },
+  "pa-act": {
+    "title": "Patents Act 1994 (SSO, current as at 27 Sep 2026)",
+    "short": "PA",
+    "type": "statute",
+    "jurisdiction": "SG",
+    "as_at": "2026-09-27",
+    "format": "text",
+    "paths": [
+      ".private/sources/ip/patents_act.txt"
+    ],
+    "locator_style": "s 14(4)"
+  }
+}
